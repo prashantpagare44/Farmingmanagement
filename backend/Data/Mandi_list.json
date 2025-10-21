@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Lucknow APMC",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "latitude": 26.8467,
+    "longitude": 80.9462
+  },
+  {
+    "name": "Varanasi APMC",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "latitude": 25.3176,
+    "longitude": 82.9739
+  },
+  {
+    "name": "Agra APMC",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "latitude": 27.1767,
+    "longitude": 78.0081
+  },
+  {
+    "name": "Bareilly APMC",
+    "city": "Bareilly",
+    "state": "Uttar Pradesh",
+    "latitude": 28.364,
+    "longitude": 79.4155
+  },
+  {
+    "name": "Meerut APMC",
+    "city": "Meerut",
+    "state": "Uttar Pradesh",
+    "latitude": 28.9845,
+    "longitude": 77.7064
+  },
+  {
+    "name": "Ludhiana APMC",
+    "city": "Ludhiana",
+    "state": "Punjab",
+    "latitude": 30.900965,
+    "longitude": 75.857277
+  },
+  {
+    "name": "Amritsar APMC",
+    "city": "Amritsar",
+    "state": "Punjab",
+    "latitude": 31.634,
+    "longitude": 74.8723
+  },
+  {
+    "name": "Bathinda APMC",
+    "city": "Bathinda",
+    "state": "Punjab",
+    "latitude": 30.211,
+    "longitude": 74.9455
+  },
+  {
+    "name": "Karnal APMC",
+    "city": "Karnal",
+    "state": "Haryana",
+    "latitude": 29.6856,
+    "longitude": 76.9905
+  },
+  {
+    "name": "Hisar APMC",
+    "city": "Hisar",
+    "state": "Haryana",
+    "latitude": 29.1519,
+    "longitude": 75.7211
+  },
+  {
+    "name": "Jaipur APMC",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "latitude": 26.9124,
+    "longitude": 75.7873
+  },
+  {
+    "name": "Jodhpur APMC",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "latitude": 26.2389,
+    "longitude": 73.0243
+  },
+  {
+    "name": "Udaipur APMC",
+    "city": "Udaipur",
+    "state": "Rajasthan",
+    "latitude": 24.5854,
+    "longitude": 73.7125
+  },
+  {
+    "name": "Ahmedabad APMC",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "latitude": 23.0225,
+    "longitude": 72.5714
+  },
+  {
+    "name": "Rajkot APMC",
+    "city": "Rajkot",
+    "state": "Gujarat",
+    "latitude": 22.3039,
+    "longitude": 70.8022
+  },
+  {
+    "name": "Surat APMC",
+    "city": "Surat",
+    "state": "Gujarat",
+    "latitude": 21.1702,
+    "longitude": 72.8311
+  },
+  {
+    "name": "Pune APMC",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "latitude": 18.5204,
+    "longitude": 73.8567
+  },
+  {
+    "name": "Nashik APMC",
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "latitude": 19.9975,
+    "longitude": 73.7898
+  },
+  {
+    "name": "Akola APMC",
+    "city": "Akola",
+    "state": "Maharashtra",
+    "latitude": 20.7,
+    "longitude": 76.99
+  },
+  {
+    "name": "Aurangabad APMC",
+    "city": "Aurangabad",
+    "state": "Maharashtra",
+    "latitude": 19.8762,
+    "longitude": 75.3433
+  },
+  {
+    "name": "Indore APMC",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "latitude": 22.7196,
+    "longitude": 75.8577
+  },
+  {
+    "name": "Bhopal APMC",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "latitude": 23.2599,
+    "longitude": 77.4126
+  },
+  {
+    "name": "Raipur APMC",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "latitude": 21.2514,
+    "longitude": 81.6296
+  },
+  {
+    "name": "Bengaluru APMC (Yeshwantpur)",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "latitude": 12.9716,
+    "longitude": 77.5946
+  },
+  {
+    "name": "Hubli APMC",
+    "city": "Hubballi",
+    "state": "Karnataka",
+    "latitude": 15.3647,
+    "longitude": 75.1234
+  },
+  {
+    "name": "Guntur APMC",
+    "city": "Guntur",
+    "state": "Andhra Pradesh",
+    "latitude": 16.3142,
+    "longitude": 80.435
+  },
+  {
+    "name": "Vijayawada APMC",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "latitude": 16.5062,
+    "longitude": 80.648
+  },
+  {
+    "name": "Hyderabad APMC (Gudimalkapur)",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "latitude": 17.385,
+    "longitude": 78.4867
+  },
+  {
+    "name": "Guwahati APMC",
+    "city": "Guwahati",
+    "state": "Assam",
+    "latitude": 26.1445,
+    "longitude": 91.7362
+  },
+  {
+    "name": "Patna APMC",
+    "city": "Patna",
+    "state": "Bihar",
+    "latitude": 25.5941,
+    "longitude": 85.1376
+  },
+  {
+    "name": "Ranchi APMC",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "latitude": 23.3441,
+    "longitude": 85.3096
+  },
+  {
+    "name": "Bhubaneswar APMC",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "latitude": 20.2961,
+    "longitude": 85.8245
+  },
+  {
+    "name": "Cuttack APMC",
+    "city": "Cuttack",
+    "state": "Odisha",
+    "latitude": 20.4625,
+    "longitude": 85.8828
+  },
+  {
+    "name": "Kolkata APMC (Sodepur/Kolkata markets)",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "latitude": 22.5726,
+    "longitude": 88.3639
+  },
+  {
+    "name": "Bardhaman APMC",
+    "city": "Bardhaman (Burdwan)",
+    "state": "West Bengal",
+    "latitude": 23.2324,
+    "longitude": 87.8617
+  },
+  {
+    "name": "Chennai APMC",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "latitude": 13.0827,
+    "longitude": 80.2707
+  },
+  {
+    "name": "Coimbatore APMC",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "latitude": 11.0168,
+    "longitude": 76.9558
+  },
+  {
+    "name": "Thiruvananthapuram APMC",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "latitude": 8.5241,
+    "longitude": 76.9366
+  },
+  {
+    "name": "Kozhikode APMC",
+    "city": "Kozhikode",
+    "state": "Kerala",
+    "latitude": 11.2588,
+    "longitude": 75.7804
+  },
+  {
+  "name": "Indore APMC",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "latitude": 22.7196,
+  "longitude": 75.8577
+}
+]

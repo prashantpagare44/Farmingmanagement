@@ -1,0 +1,9 @@
+{
+  "app_name": "Smart Farming",
+  "slogan": "Make farming easy and smart!",
+  "description": "Crop guidance, weather information, and market prices.",
+  "login_button": "Log In",
+  "google_login": "Continue with Google",
+  "new_account": "Don't have an account?",
+  "register_here": "Register here"
+}

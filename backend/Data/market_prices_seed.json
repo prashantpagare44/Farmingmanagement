@@ -1,0 +1,5 @@
+[
+  { "mandiName": "Indore APMC Mandi", "commodity": "Wheat", "date": "2025-09-01T00:00:00.000Z", "avgPrice": 2450 },
+  { "mandiName": "Indore APMC Mandi", "commodity": "Wheat", "date": "2025-09-15T00:00:00.000Z", "avgPrice": 2600 },
+  { "mandiName": "Lucknow APMC", "commodity": "Rice", "date": "2025-09-01T00:00:00.000Z", "avgPrice": 3800 }
+]

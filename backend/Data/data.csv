@@ -1,0 +1,912 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_x0020_Price,Max_x0020_Price,Modal_x0020_Price
+Gujarat,Amreli,Damnagar,Ginger(Green),"Green Ginger",FAQ,01/10/2025,3850,5050,4200
+Gujarat,Amreli,Damnagar,Lemon,Lemon,FAQ,01/10/2025,2000,3000,2550
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)","Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,1500,3500,2500
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)",Drumstick,Other,FAQ,01/10/2025,12500,13500,13000
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)",Potato,Other,FAQ,01/10/2025,1200,1800,1500
+Gujarat,Bharuch,Jambusar,"Bajra(Pearl Millet/Cumbu)",Other,FAQ,01/10/2025,2300,2700,2500
+Gujarat,Bharuch,Jambusar,Jowar(Sorghum),Other,FAQ,01/10/2025,3000,3600,3300
+Gujarat,Bharuch,Jambusar(Kaavi),"Castor Seed",Other,FAQ,01/10/2025,5400,5800,5600
+Gujarat,Bharuch,Jambusar(Kaavi),Maize,Other,FAQ,01/10/2025,1700,2100,1900
+Gujarat,Jamnagar,Dhrol,"Bajra(Pearl Millet/Cumbu)",Other,FAQ,01/10/2025,1800,4970,1910
+Gujarat,Mehsana,Kadi,"Black Gram (Urd Beans)(Whole)","Black Gram (Whole)",FAQ,01/10/2025,7000,7600,7425
+Haryana,Gurgaon,Gurgaon,Cauliflower,Other,FAQ,01/10/2025,2000,3000,2500
+Haryana,Hissar,Hansi,Apple,Other,Medium,01/10/2025,5000,10000,8000
+Haryana,Hissar,Hansi,"Bottle gourd",Other,FAQ,01/10/2025,1500,2000,1800
+Haryana,Hissar,Hansi,Capsicum,Other,FAQ,01/10/2025,5000,7000,6000
+Haryana,Hissar,Hansi,Potato,Other,FAQ,01/10/2025,1000,3500,1500
+Haryana,Kurukshetra,Iamailabad,Apple,Apple,Large,01/10/2025,8500,11500,10000
+Haryana,Kurukshetra,Iamailabad,Banana,Other,Large,01/10/2025,2500,3500,3020
+Haryana,Mahendragarh-Narnaul,Narnaul,Cabbage,Cabbage,FAQ,01/10/2025,1000,2000,1500
+Haryana,Mahendragarh-Narnaul,Narnaul,Lemon,Lemon,FAQ,01/10/2025,3000,4000,4000
+Haryana,Mahendragarh-Narnaul,Narnaul,Onion,Onion,FAQ,01/10/2025,1200,1600,1500
+Haryana,Mahendragarh-Narnaul,Narnaul,Pumpkin,Pumpkin,FAQ,01/10/2025,1000,1500,1200
+Haryana,Panipat,Panipat,Pomegranate,Pomogranate,Medium,01/10/2025,3000,7000,5000
+"Himachal Pradesh",Kangra,Dharamshala,"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,3200,3500,3350
+"Himachal Pradesh",Kangra,Dharamshala,Cabbage,Other,FAQ,01/10/2025,2600,3000,2800
+"Himachal Pradesh",Kangra,Dharamshala,Cucumbar(Kheera),Other,FAQ,01/10/2025,3000,5500,4200
+"Himachal Pradesh",Kangra,Dharamshala,"Green Chilli",Other,FAQ,01/10/2025,9000,10000,9500
+"Himachal Pradesh",Kangra,Dharamshala,Pomegranate,Other,Medium,01/10/2025,11000,14000,12500
+"Himachal Pradesh",Kangra,Dharamshala,Tomato,Other,FAQ,01/10/2025,3000,3400,3200
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Cabbage,Cabbage,FAQ,01/10/2025,3800,4200,4000
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Coriander(Leaves),Coriander,FAQ,01/10/2025,17000,20000,18500
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),"Green Chilli","Green Chilly",FAQ,01/10/2025,11000,12500,11700
+"Himachal Pradesh",Kangra,Palampur,Beetroot,Beetroot,FAQ,01/10/2025,4000,5000,4500
+"Himachal Pradesh",Kangra,Palampur,Brinjal,Brinjal,FAQ,01/10/2025,2500,3000,2700
+"Himachal Pradesh",Kangra,Palampur,Capsicum,Capsicum,FAQ,01/10/2025,11000,12000,11500
+"Himachal Pradesh",Kangra,Palampur,Cauliflower,Cauliflower,FAQ,01/10/2025,9000,10000,9500
+"Himachal Pradesh",Kullu,"Kullu(Patli Kuhal)",Apple,Other,Medium,01/10/2025,600,4000,3000
+"Himachal Pradesh",Una,Santoshgarh,Brinjal,Round/Long,FAQ,01/10/2025,2000,2200,2100
+"Himachal Pradesh",Una,Santoshgarh,Garlic,Other,FAQ,01/10/2025,7000,8000,7500
+"Himachal Pradesh",Una,Santoshgarh,Papaya,Papaya,Large,01/10/2025,3000,3000,3000
+"Himachal Pradesh",Una,Santoshgarh,Pomegranate,Other,Large,01/10/2025,10000,10000,10000
+"Himachal Pradesh",Una,Santoshgarh,Potato,Jyoti,FAQ,01/10/2025,1100,1200,1150
+"Himachal Pradesh",Una,Santoshgarh,Pumpkin,Pumpkin,FAQ,01/10/2025,1200,1500,1350
+Karnataka,Bangalore,Ramanagara,"Bitter gourd","Bitter Gourd",Local,01/10/2025,1600,2400,2000
+Karnataka,Bangalore,Ramanagara,Brinjal,Round,Local,01/10/2025,1200,1600,1400
+Kerala,Alappuzha,Chengannur,"Bitter gourd",Other,FAQ,01/10/2025,4700,5200,5000
+Kerala,Alappuzha,Chengannur,Cabbage,Other,FAQ,01/10/2025,2800,3100,3000
+Kerala,Alappuzha,Chengannur,Coconut,Big,FAQ,01/10/2025,6900,7200,7000
+Kerala,Alappuzha,Chengannur,Potato,Potato,FAQ,01/10/2025,2800,3100,3000
+Kerala,Alappuzha,Cherthala,Brinjal,Brinjal,FAQ,01/10/2025,3400,3600,3500
+Kerala,Alappuzha,Cherthala,Cauliflower,Cauliflower,FAQ,01/10/2025,4000,4200,4100
+Kerala,Alappuzha,Cherthala,"Green Chilli","Green Chilly",FAQ,01/10/2025,5000,5200,5100
+Kerala,Alappuzha,Cherthala,"Little gourd (Kundru)",Other,FAQ,01/10/2025,3200,3400,3300
+Kerala,Alappuzha,Cherthala,Snakeguard,Other,FAQ,01/10/2025,3500,3700,3600
+Kerala,Alappuzha,Harippad,Amaranthus,Other,FAQ,01/10/2025,5000,5500,5000
+Kerala,Alappuzha,Harippad,Amphophalus,Other,FAQ,01/10/2025,5000,5500,5000
+Kerala,Alappuzha,Harippad,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,4000,4600,4000
+Kerala,Alappuzha,Harippad,"Bitter gourd",Other,FAQ,01/10/2025,5000,5500,5000
+Kerala,Alappuzha,Harippad,"Bottle gourd",Other,FAQ,01/10/2025,1500,2000,1500
+Kerala,Alappuzha,Harippad,Capsicum,Other,FAQ,01/10/2025,8000,8700,8000
+Kerala,Alappuzha,Harippad,Carrot,Other,FAQ,01/10/2025,6000,6500,6000
+Kerala,Alappuzha,Harippad,Mango,Other,Medium,01/10/2025,5000,5500,5000
+Kerala,Ernakulam,"Mazhuvannur VFPCK","Bitter gourd","Bitter Gourd",FAQ,01/10/2025,3200,5000,4500
+Kerala,Ernakulam,"Mazhuvannur VFPCK",Pineapple,"Pine Apple",Large,01/10/2025,2500,5800,4300
+Kerala,Kannur,Thalasserry,"Black pepper",Other,FAQ,01/10/2025,63800,64500,64000
+Kerala,Kannur,Thalasserry,Tomato,Other,FAQ,01/10/2025,1800,2200,2000
+Kerala,Kollam,Anchal,Cabbage,Other,FAQ,01/10/2025,5600,5800,5700
+Kerala,Kollam,Anchal,Coconut,Other,FAQ,01/10/2025,7700,7900,7800
+Kerala,Kollam,Anchal,Potato,Other,FAQ,01/10/2025,3700,3900,3800
+Kerala,Kottayam,Pampady,Banana,Medium,Medium,01/10/2025,6000,7500,6500
+Kerala,Kottayam,Pampady,Banana,Palayamthodan,Medium,01/10/2025,2500,3500,3000
+Kerala,Kottayam,Pampady,Drumstick,Other,FAQ,01/10/2025,9000,11000,10000
+Kerala,Kottayam,Pampady,Potato,Other,FAQ,01/10/2025,3000,4000,3500
+Kerala,Kozhikode(Calicut),Mukkom,Amphophalus,Amphophalus,FAQ,01/10/2025,5600,6000,5800
+Kerala,Kozhikode(Calicut),Mukkom,Apple,Other,Large,01/10/2025,11000,12000,11500
+Kerala,Kozhikode(Calicut),Mukkom,"Coconut Seed",Other,FAQ,01/10/2025,7200,7500,7300
+Kerala,Kozhikode(Calicut),Mukkom,Drumstick,Drumstick,FAQ,01/10/2025,9300,9700,9500
+Kerala,Kozhikode(Calicut),Mukkom,"Green Chilli","Green Chilly",FAQ,01/10/2025,5000,5300,5100
+Kerala,Kozhikode(Calicut),Mukkom,Pumpkin,Pumpkin,FAQ,01/10/2025,3200,3500,3300
+Kerala,Kozhikode(Calicut),Mukkom,Snakeguard,Snakeguard,FAQ,01/10/2025,4500,4800,4600
+Kerala,Thiruvananthapuram,"PAPPANCHANI VFPCK","Amranthas Red","Chawli Lal",FAQ,01/10/2025,48,50,49
+Kerala,Thiruvananthapuram,"PAPPANCHANI VFPCK",Cowpea(Veg),"Bean Barbati",FAQ,01/10/2025,78,80,79
+"Madhya Pradesh",Badwani,Sendhwa,Maize,Local,FAQ,01/10/2025,1220,1560,1560
+"Madhya Pradesh",Badwani,Sendhwa(F&V),Coriander(Leaves),Local,FAQ,01/10/2025,800,1000,900
+"Madhya Pradesh",Badwani,Sendhwa(F&V),Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,600,900,800
+"Madhya Pradesh",Badwani,Sendhwa(F&V),Onion,Red,Non-FAQ,01/10/2025,600,900,700
+"Madhya Pradesh",Dewas,Sonkatch,Wheat,Wheat,FAQ,01/10/2025,2465,2485,2485
+"Madhya Pradesh",Dhar,Gandhwani,Cotton,"Without Ginned Cotton",FAQ,01/10/2025,4600,4600,4600
+"Madhya Pradesh",Indore,Indore,"Kabuli Chana(Chickpeas-White)","Dollar Gram",FAQ,01/10/2025,5705,9790,9790
+"Madhya Pradesh",Indore,Indore,Soyabean,Soyabeen,FAQ,01/10/2025,3360,4085,4085
+"Madhya Pradesh",Morena,Sabalgarh(F&V),"Green Chilli","Green Chilly",FAQ,01/10/2025,2000,2000,2000
+Maharashtra,Ahmednagar,Shrirampur,"Bottle gourd",Other,Local,01/10/2025,700,1000,850
+Maharashtra,Ahmednagar,Shrirampur,Guar,Other,Local,01/10/2025,6000,7000,6500
+Maharashtra,Ahmednagar,Shrirampur,Potato,Other,Local,01/10/2025,1400,1600,1500
+Maharashtra,Jalgaon,Jalgaon(Masawat),"Black Gram (Urd Beans)(Whole)",Other,Non-FAQ,01/10/2025,4500,4500,4500
+Maharashtra,Mumbai,Mumbai,"French Beans (Frasbean)",Other,Local,01/10/2025,3000,3600,3300
+Maharashtra,Nagpur,Kalmeshwar,Coriander(Leaves),Other,Local,01/10/2025,5540,6000,5860
+Maharashtra,Nagpur,Kalmeshwar,Tomato,Other,Local,01/10/2025,2025,2500,2345
+Maharashtra,Pune,Pune(Pimpri),"Bhindi(Ladies Finger)",Other,Local,01/10/2025,4000,6000,5000
+Maharashtra,Pune,Pune(Pimpri),Cabbage,Other,Local,01/10/2025,1200,1800,1500
+Maharashtra,Pune,Pune(Pimpri),Cauliflower,Other,Local,01/10/2025,1200,1200,1200
+Maharashtra,Pune,Pune(Pimpri),Onion,Local,Local,01/10/2025,1500,1500,1500
+Maharashtra,Pune,Pune(Pimpri),Spinach,Other,Local,01/10/2025,6,9,8
+Maharashtra,Satara,Vai,"Bhindi(Ladies Finger)",Other,Local,01/10/2025,5000,6000,5500
+Maharashtra,Satara,Vai,Cucumbar(Kheera),Other,Local,01/10/2025,1000,1500,1250
+Odisha,Balasore,Jaleswar,Brinjal,Other,FAQ,01/10/2025,3500,4000,3800
+Odisha,Balasore,Jaleswar,Cabbage,Other,FAQ,01/10/2025,2800,3500,3000
+Odisha,Boudh,Boudh,Tomato,Other,FAQ,01/10/2025,3800,4200,4000
+Punjab,Hoshiarpur,Mukerian,Banana,"Banana - Ripe",Medium,01/10/2025,2600,3400,3000
+Punjab,Hoshiarpur,Mukerian,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,2500,3500,3000
+Punjab,Hoshiarpur,Mukerian,"Bitter gourd",Other,FAQ,01/10/2025,2500,3500,3000
+Punjab,Hoshiarpur,Mukerian,"Green Chilli",Other,FAQ,01/10/2025,6000,7000,6500
+Punjab,Ludhiana,Doraha,Capsicum,Capsicum,FAQ,01/10/2025,450,4500,4500
+Punjab,Ludhiana,Doraha,Tomato,Other,Non-FAQ,01/10/2025,1700,2400,2200
+Punjab,Ludhiana,Ludhiana,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,1200,1800,1400
+Punjab,Ludhiana,Ludhiana,Coriander(Leaves),Other,FAQ,01/10/2025,3000,6000,4000
+Punjab,Ludhiana,Ludhiana,Guava,Other,Medium,01/10/2025,1000,2500,1500
+Punjab,Ludhiana,Ludhiana,"Peas Wet",Other,FAQ,01/10/2025,3000,9000,6000
+Punjab,Ludhiana,Ludhiana,Potato,Other,FAQ,01/10/2025,300,1000,600
+Punjab,Ludhiana,Ludhiana,Tomato,Other,FAQ,01/10/2025,800,2100,1400
+Punjab,Sangrur,Ahmedgarh,Potato,Other,FAQ,01/10/2025,1000,1200,1000
+Punjab,Tarntaran,Patti,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,2000,2400,2200
+Punjab,Tarntaran,Patti,Onion,Other,FAQ,01/10/2025,2000,2400,2200
+Punjab,Tarntaran,Tarantaran,Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,2500,3000,2600
+Punjab,Tarntaran,Tarantaran,Potato,Other,FAQ,01/10/2025,800,1000,900
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Cauliflower,Other,FAQ,01/10/2025,2400,2800,2600
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Guava,Guava,Medium,01/10/2025,2900,3300,3100
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Pineapple,Other,Medium,01/10/2025,4800,5200,5000
+Rajasthan,Ganganagar,Suratgarh,Guar,Other,FAQ,01/10/2025,4515,4515,4515
+Rajasthan,Ganganagar,Suratgarh,Potato,"(Red Nanital)",FAQ,01/10/2025,1500,1600,1550
+Rajasthan,Hanumangarh,Rawatsar,Potato,"(Red Nanital)",FAQ,01/10/2025,1000,1000,1000
+Rajasthan,"Jaipur Rural",Bassi,"Bajra(Pearl Millet/Cumbu)",Other,Non-FAQ,01/10/2025,2000,2525,2262
+Rajasthan,"Jaipur Rural",Bassi,"Guar Seed(Cluster Beans Seed)",Other,FAQ,01/10/2025,4305,4305,4305
+Rajasthan,"Jaipur Rural",Bassi,Onion,Other,Non-FAQ,01/10/2025,2400,2600,2500
+Rajasthan,Rajsamand,Rajsamand,Potato,Potato,FAQ,01/10/2025,1300,1500,1400
+Rajasthan,Rajsamand,Rajsamand,Tomato,Tomato,FAQ,01/10/2025,1800,2000,1900
+Telangana,Karimnagar,Vemulawada,Paddy(Dhan)(Common),"I.R. 64",FAQ,01/10/2025,2300,2320,2320
+Telangana,"Ranga Reddy",Chevella,Tomato,Deshi,FAQ,01/10/2025,1200,1200,1200
+Tripura,"South District",Barpathari,Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,4900,5100,5000
+"Uttar Pradesh",Badaun,Visoli,Maize,Yellow,FAQ,01/10/2025,2000,2010,2000
+"Uttar Pradesh",Bulandshahar,Gulavati,"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,900,1100,1000
+"Uttar Pradesh",Bulandshahar,Gulavati,Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,1200,1400,1300
+"Uttar Pradesh",Bulandshahar,Gulavati,"Green Chilli","Green Chilly",FAQ,01/10/2025,2000,2200,2100
+"Uttar Pradesh",Bulandshahar,Gulavati,Potato,Desi,FAQ,01/10/2025,1100,1300,1200
+"Uttar Pradesh",Bulandshahar,Gulavati,Pumpkin,Other,FAQ,01/10/2025,700,800,750
+"Uttar Pradesh",Etah,Aliganj,Paddy(Dhan)(Basmati),"Basmati 1509",FAQ,01/10/2025,2450,2500,2455
+"Uttar Pradesh",Etah,Aliganj,Wheat,Dara,FAQ,01/10/2025,2450,2460,2455
+"Uttar Pradesh",Hathras,Shadabad,Onion,Red,FAQ,01/10/2025,1400,1500,1450
+"Uttar Pradesh",Hathras,Sikandraraau,"Bajra(Pearl Millet/Cumbu)",Deshi,FAQ,01/10/2025,2245,2385,2355
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Lemon,Lemon,FAQ,01/10/2025,4100,4150,4120
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Potato,Desi,FAQ,01/10/2025,1700,1765,1733
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Tomato,Local,FAQ,01/10/2025,2400,2460,2430
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Wheat,Dara,FAQ,01/10/2025,2480,2530,2510
+"West Bengal",Darjeeling,Karsiyang(Matigara),Cabbage,Other,FAQ,01/10/2025,2800,3000,2900
+"West Bengal",Darjeeling,Karsiyang(Matigara),Onion,Other,FAQ,01/10/2025,2700,2900,2800
+"West Bengal",Darjeeling,Karsiyang(Matigara),"Squash(Chappal Kadoo)",Other,FAQ,01/10/2025,1500,1700,1600
+"West Bengal",Darjeeling,Siliguri,Banana,Other,Large,01/10/2025,1800,2000,1900
+"West Bengal",Medinipur(E),Egra/contai,"Green Chilli","Green Chilly",FAQ,01/10/2025,4000,4200,4100
+"West Bengal",Medinipur(E),Egra/contai,Onion,Onion,FAQ,01/10/2025,1600,1800,1700
+"West Bengal",Medinipur(E),Egra/contai,Rice,Coarse,FAQ,01/10/2025,3600,3800,3700
+"West Bengal","North 24 Parganas",Barasat,Onion,Other,FAQ,01/10/2025,2200,2200,2200
+"Andhra Pradesh",Chittor,Mulakalacheruvu,Tomato,Local,FAQ,01/10/2025,1000,2300,1800
+Bihar,Bhojpur,Aarah,Potato,Jyoti,FAQ,01/10/2025,2000,2200,2100
+Gujarat,Amreli,Damnagar,Cauliflower,Cauliflower,FAQ,01/10/2025,1050,2050,1400
+Gujarat,Amreli,Damnagar,Coriander(Leaves),Coriander,FAQ,01/10/2025,9350,10000,9900
+Gujarat,Amreli,Damnagar,"Green Chilli","Green Chilly",FAQ,01/10/2025,2200,3050,2650
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)",Cabbage,Other,FAQ,01/10/2025,1000,1500,1000
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)","Green Chilli",Other,FAQ,01/10/2025,1200,3000,2500
+Gujarat,Jamnagar,Dhrol,"Bengal Gram(Gram)(Whole)",Other,FAQ,01/10/2025,4475,4970,4725
+Gujarat,Jamnagar,Dhrol,Groundnut,Other,FAQ,01/10/2025,4100,5775,4940
+Gujarat,Jamnagar,Dhrol,Mustard,Other,FAQ,01/10/2025,4700,5800,5250
+Gujarat,Jamnagar,Dhrol,Wheat,Other,FAQ,01/10/2025,2175,2525,2350
+Gujarat,Mehsana,Kadi,Ajwan,Other,FAQ,01/10/2025,5400,6125,6000
+Gujarat,Rajkot,Dhoraji,Soyabean,Yellow,Non-FAQ,01/10/2025,4055,4105,4105
+Gujarat,Surat,Songadh,"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,4650,5560,5050
+Haryana,Gurgaon,Gurgaon,Banana,Other,Large,01/10/2025,2000,3000,2500
+Haryana,Gurgaon,Gurgaon,Pomegranate,Other,Large,01/10/2025,5000,7000,6000
+Haryana,Hissar,Hansi,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,2500,3500,3000
+Haryana,Hissar,Hansi,"Bitter gourd",Other,FAQ,01/10/2025,4000,4500,4200
+Haryana,Hissar,Hansi,"French Beans (Frasbean)",Other,FAQ,01/10/2025,4000,5000,4500
+Haryana,Hissar,Hansi,Orange,Other,Medium,01/10/2025,5000,6000,5500
+Haryana,Hissar,Hansi,"Peas Wet",Other,FAQ,01/10/2025,20000,20000,20000
+Haryana,Hissar,Hansi,Pomegranate,Other,Medium,01/10/2025,8000,14000,10000
+Haryana,Hissar,Hansi,Pumpkin,Other,FAQ,01/10/2025,1000,1500,1300
+Haryana,Hissar,Hansi,"Sweet Potato",Other,FAQ,01/10/2025,4000,5000,4500
+Haryana,Hissar,Hansi,Tomato,Other,FAQ,01/10/2025,2500,3500,3000
+Haryana,Hissar,Narnaund,Paddy(Dhan)(Common),Paddy,FAQ,01/10/2025,2389,2389,2389
+Haryana,Mahendragarh-Narnaul,Narnaul,"Bitter gourd","Bitter Gourd",FAQ,01/10/2025,3000,3000,3000
+Haryana,Mahendragarh-Narnaul,Narnaul,Brinjal,Brinjal,FAQ,01/10/2025,1000,2000,1500
+Haryana,Mahendragarh-Narnaul,Narnaul,"Green Chilli","Green Chilly",FAQ,01/10/2025,2000,3000,2500
+Haryana,Mahendragarh-Narnaul,Narnaul,"Mousambi(Sweet Lime)",Mousambi,Medium,01/10/2025,3000,3500,3500
+Haryana,Mahendragarh-Narnaul,Narnaul,Potato,Potato,FAQ,01/10/2025,1000,1300,1200
+Haryana,Mahendragarh-Narnaul,Narnaul,Raddish,Raddish,FAQ,01/10/2025,1000,1500,1500
+Haryana,Mahendragarh-Narnaul,Narnaul,"Sponge gourd","Sponge gourd",FAQ,01/10/2025,2500,2500,2500
+Haryana,Panipat,Panipat,"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,800,1600,1200
+Haryana,Panipat,Panipat,Brinjal,"Arkasheela Mattigulla",FAQ,01/10/2025,800,1400,1100
+"Himachal Pradesh",Kangra,Dharamshala,Apple,Other,Medium,01/10/2025,5000,6500,5800
+"Himachal Pradesh",Kangra,Dharamshala,Banana,Other,Medium,01/10/2025,4000,4500,4250
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Banana,"Banana - Ripe",Medium,01/10/2025,4200,5000,4600
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Pumpkin,Pumpkin,FAQ,01/10/2025,2800,3200,3000
+"Himachal Pradesh",Kangra,Palampur,Apple,Apple,Medium,01/10/2025,7000,10000,8500
+"Himachal Pradesh",Kangra,Palampur,Apple,"Kullu Royal Delicious",Medium,01/10/2025,3000,9000,6000
+"Himachal Pradesh",Kangra,Palampur,Banana,"Banana - Ripe",Medium,01/10/2025,4200,4800,4500
+"Himachal Pradesh",Kangra,Palampur,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,3500,3800,3600
+"Himachal Pradesh",Kangra,Palampur,"Bitter gourd",Other,FAQ,01/10/2025,3800,4000,3900
+"Himachal Pradesh",Kangra,Palampur,Carrot,Carrot,FAQ,01/10/2025,2800,3200,3000
+"Himachal Pradesh",Kangra,Palampur,Coriander(Leaves),Coriander,FAQ,01/10/2025,16000,18000,17000
+"Himachal Pradesh",Kangra,Palampur,Cucumbar(Kheera),Other,FAQ,01/10/2025,3400,3500,3450
+"Himachal Pradesh",Kangra,Palampur,Mashrooms,Other,FAQ,01/10/2025,17000,20000,19000
+"Himachal Pradesh",Kangra,Palampur,"Persimon(Japani Fal)",Other,Medium,01/10/2025,6000,7000,6500
+"Himachal Pradesh",Kangra,Palampur,Raddish,Raddish,FAQ,01/10/2025,2500,3000,2700
+"Himachal Pradesh",Kangra,Palampur,Tomato,Tomato,FAQ,01/10/2025,3000,3200,3100
+"Himachal Pradesh",Una,Santoshgarh,Apple,Other,Large,01/10/2025,3000,6500,4750
+"Himachal Pradesh",Una,Santoshgarh,Cabbage,Cabbage,FAQ,01/10/2025,2800,3000,2900
+"Himachal Pradesh",Una,Santoshgarh,Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,2000,3000,2500
+"Himachal Pradesh",Una,Santoshgarh,Ginger(Green),"Green Ginger",FAQ,01/10/2025,5000,5200,5100
+"Himachal Pradesh",Una,Santoshgarh,"Green Chilli","Green Chilly",FAQ,01/10/2025,6000,7000,6500
+"Himachal Pradesh",Una,Santoshgarh,Onion,Onion,FAQ,01/10/2025,1400,2000,1700
+Karnataka,Bangalore,Ramanagara,Capsicum,Capsicum,Local,01/10/2025,2400,3500,3000
+Karnataka,Bangalore,Ramanagara,Drumstick,Drumstick,Local,01/10/2025,10000,11000,10500
+Kerala,Alappuzha,Chengannur,Beetroot,Beetroot,FAQ,01/10/2025,2300,2600,2400
+Kerala,Alappuzha,Chengannur,Cauliflower,Other,FAQ,01/10/2025,0,0,4000
+Kerala,Alappuzha,Chengannur,"Mango (Raw-Ripe)","Mango - Raw-Ripe",FAQ,01/10/2025,0,0,7000
+Kerala,Alappuzha,Chengannur,Onion,Small,FAQ,01/10/2025,3800,4300,4000
+Kerala,Alappuzha,Chengannur,Pumpkin,Other,FAQ,01/10/2025,1800,2100,2000
+Kerala,Alappuzha,Chengannur,Tomato,Tomato,FAQ,01/10/2025,2800,3100,3000
+Kerala,Alappuzha,Cherthala,"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,5000,5200,5100
+Kerala,Alappuzha,Cherthala,Potato,Chips,FAQ,01/10/2025,4000,4200,4100
+Kerala,Alappuzha,Cherthala,Ridgeguard(Tori),Other,FAQ,01/10/2025,4200,4400,4300
+Kerala,Alappuzha,Harippad,Onion,Other,FAQ,01/10/2025,5000,5500,5000
+Kerala,Ernakulam,"Mazhuvannur VFPCK",Ashgourd,Ashgourd,FAQ,01/10/2025,1300,2500,1800
+Kerala,Ernakulam,"Mazhuvannur VFPCK",Banana,"Nendra Bale",Large,01/10/2025,1500,4000,3300
+Kerala,Ernakulam,"Mazhuvannur VFPCK",Tapioca,Other,FAQ,01/10/2025,1000,1800,1500
+Kerala,Kannur,Thalasserry,Banana,Other,Large,01/10/2025,4800,5000,4900
+Kerala,Kannur,Thalasserry,"Coconut Oil",Other,FAQ,01/10/2025,37800,38400,38000
+Kerala,Kollam,Anchal,Banana,Poovan,Medium,01/10/2025,6500,6700,6600
+Kerala,Kollam,Anchal,"Bitter gourd","Bitter Gourd",FAQ,01/10/2025,7500,7700,7600
+Kerala,Kollam,Anchal,"Bottle gourd",Other,FAQ,01/10/2025,2200,2400,2300
+Kerala,Kollam,Anchal,Brinjal,Brinjal,FAQ,01/10/2025,5200,5400,5300
+Kerala,Kollam,Anchal,Cauliflower,Cauliflower,FAQ,01/10/2025,4500,4700,4600
+Kerala,Kollam,Anchal,Colacasia,Colacasia,FAQ,01/10/2025,6500,6700,6600
+Kerala,Kollam,Anchal,Onion,Other,FAQ,01/10/2025,3700,3900,3800
+Kerala,Kollam,Anchal,Pumpkin,Pumpkin,FAQ,01/10/2025,2600,2800,2700
+Kerala,Kollam,Anchal,Tomato,Hybrid,FAQ,01/10/2025,3600,3800,3700
+Kerala,Kottayam,Pampady,Ashgourd,Other,FAQ,01/10/2025,1500,2500,2000
+Kerala,Kottayam,Pampady,"Bitter gourd","Bitter Gourd",FAQ,01/10/2025,3000,4000,3500
+Kerala,Kottayam,Pampady,Cabbage,Other,FAQ,01/10/2025,3400,5000,4500
+Kerala,Kottayam,Pampady,Colacasia,Other,FAQ,01/10/2025,4500,6500,5500
+Kerala,Kottayam,Pampady,"Elephant Yam (Suran)",Other,FAQ,01/10/2025,4000,5500,5000
+Kerala,Kottayam,Pampady,Onion,Big,FAQ,01/10/2025,1900,2700,2000
+Kerala,Kozhikode(Calicut),Mukkom,Banana,Other,Large,01/10/2025,5300,5500,5400
+Kerala,Kozhikode(Calicut),Mukkom,Cowpea(Veg),"Cowpea (Veg)",FAQ,01/10/2025,4500,4800,4600
+Kerala,Kozhikode(Calicut),Mukkom,Pineapple,Other,Large,01/10/2025,7000,8000,7500
+"Madhya Pradesh",Badwani,Sendhwa(F&V),Cauliflower,Local,FAQ,01/10/2025,800,1100,900
+"Madhya Pradesh",Dhar,Rajgarh,Wheat,Wheat,FAQ,01/10/2025,2450,2525,2525
+"Madhya Pradesh",Khargone,Badwaha,Cotton,"Without Ginned Cotton",Non-FAQ,01/10/2025,4350,4350,4350
+"Madhya Pradesh",Morena,Sabalgarh(F&V),Brinjal,Other,FAQ,01/10/2025,800,1000,900
+"Madhya Pradesh",Morena,Sabalgarh(F&V),Cabbage,Other,FAQ,01/10/2025,1000,1000,1000
+"Madhya Pradesh",Morena,Sabalgarh(F&V),Onion,Onion,FAQ,01/10/2025,1000,1000,1000
+"Madhya Pradesh",Shajapur,Susner,Soyabean,Soyabeen,Non-FAQ,01/10/2025,3900,4200,4200
+"Madhya Pradesh",Shivpuri,Barad,Soyabean,Soyabeen,Non-FAQ,01/10/2025,4225,4225,4225
+"Madhya Pradesh",Shivpuri,Karera,Wheat,Wheat,Non-FAQ,01/10/2025,2500,2500,2500
+Maharashtra,Ahmednagar,Rahuri,Tomato,Other,Local,01/10/2025,500,1200,850
+Maharashtra,Ahmednagar,Shrirampur,"Bitter gourd",Other,Local,01/10/2025,2000,3000,2500
+Maharashtra,Ahmednagar,Shrirampur,Cauliflower,Other,Local,01/10/2025,1000,1500,1250
+Maharashtra,Nagpur,Kalmeshwar,Cabbage,Other,Local,01/10/2025,1015,1500,1305
+Maharashtra,Nagpur,Kalmeshwar,Spinach,Other,Local,01/10/2025,2510,3000,2820
+Maharashtra,Satara,Vai,"Bottle gourd",Other,Local,01/10/2025,1500,2000,1750
+Maharashtra,Thane,Palghar,Rice,"1009 Kar",Local,01/10/2025,6045,6045,6045
+Maharashtra,Thane,Ulhasnagar,Wheat,Other,FAQ,01/10/2025,3200,3600,3400
+Maharashtra,Thane,Vasai,Rice,"1009 Kar",Local,01/10/2025,3450,4960,3950
+Nagaland,Tsemenyu,Tsemenyu,"Yam (Ratalu)","Yam (Ratalu)",FAQ,01/10/2025,4500,5500,5000
+Odisha,Balasore,Jaleswar,Potato,Other,FAQ,01/10/2025,1050,1400,1200
+Odisha,Boudh,Boudh,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,3500,4500,4000
+Odisha,Boudh,Boudh,Cauliflower,Other,FAQ,01/10/2025,4800,5200,5000
+Odisha,Boudh,Boudh,Tomato,Other,Non-FAQ,01/10/2025,3000,3500,3200
+Punjab,Hoshiarpur,Mukerian,Brinjal,Round,FAQ,01/10/2025,1500,2500,2000
+Punjab,Hoshiarpur,Mukerian,Raddish,Raddish,FAQ,01/10/2025,2500,3500,3000
+Punjab,Ludhiana,Ludhiana,Pumpkin,Other,FAQ,01/10/2025,300,900,600
+Punjab,Ludhiana,Ludhiana,Ridgeguard(Tori),Other,FAQ,01/10/2025,500,1800,1300
+Punjab,Sangrur,Ahmedgarh,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,2500,3000,2500
+Punjab,Tarntaran,Tarantaran,Brinjal,Other,FAQ,01/10/2025,2400,2600,2500
+Rajasthan,Beawar,Beawar,"Green Gram (Moong)(Whole)",Other,FAQ,01/10/2025,4000,8000,6000
+Rajasthan,Beawar,Beawar,Maize,Other,FAQ,01/10/2025,2200,3000,2600
+Rajasthan,Dungarpur,Dungarpur,Tomato,Tomato,FAQ,01/10/2025,2000,2500,2250
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Banana,Other,Medium,01/10/2025,2100,2500,2300
+Rajasthan,Ganganagar,"Sriganganagar (F&V)","Bitter gourd",Other,FAQ,01/10/2025,3800,4200,4000
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Ginger(Green),"Green Ginger",FAQ,01/10/2025,3800,4200,4000
+Rajasthan,Ganganagar,"Sriganganagar (F&V)","Green Chilli","Green Chilly",FAQ,01/10/2025,1900,2300,2100
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Lime,Other,Medium,01/10/2025,6000,6400,6200
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Papaya,Other,Medium,01/10/2025,1600,2000,1800
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Pomegranate,Other,Medium,01/10/2025,10800,11200,11000
+Rajasthan,Ganganagar,"Sriganganagar (F&V)","Sponge gourd","Sponge gourd",FAQ,01/10/2025,1400,1800,1600
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Tomato,Other,FAQ,01/10/2025,2200,2600,2400
+Rajasthan,Ganganagar,Suratgarh,"Bajra(Pearl Millet/Cumbu)",Other,FAQ,01/10/2025,2131,2203,2158
+Rajasthan,Ganganagar,Suratgarh,Garlic,Average,FAQ,01/10/2025,6800,7100,6950
+Rajasthan,Ganganagar,Suratgarh,Onion,"1st Sort",FAQ,01/10/2025,1300,1500,1400
+Rajasthan,Hanumangarh,Rawatsar,Onion,"1st Sort",FAQ,01/10/2025,1400,1400,1400
+Rajasthan,"Jaipur Rural",Bassi,"Bengal Gram(Gram)(Whole)",999,Non-FAQ,01/10/2025,5100,5100,5100
+Rajasthan,"Jaipur Rural",Bassi,Tomato,Other,Non-FAQ,01/10/2025,2200,2600,2400
+Rajasthan,"Jaipur Rural",Bassi,Wheat,Other,Non-FAQ,01/10/2025,2470,2560,2515
+Rajasthan,"Jaipur Rural","Chomu (Grain)",Groundnut,Other,Non-FAQ,01/10/2025,5900,6550,6200
+Rajasthan,"Jaipur Rural","Chomu (Grain)",Mustard,Other,Non-FAQ,01/10/2025,5000,5000,5000
+Telangana,Karimnagar,Jammikunta,Cotton,"Cotton (Unginned)",FAQ,01/10/2025,7421,7421,7421
+Tripura,"South District",Barpathari,"Kartali (Kantola)","Kartali (Kantola)",FAQ,01/10/2025,6900,7100,7000
+Tripura,"South District",Barpathari,Ridgeguard(Tori),Ridgeguard(Tori),FAQ,01/10/2025,6900,7100,7000
+"Uttar Pradesh",Badaun,Visoli,Potato,Desi,FAQ,01/10/2025,700,700,700
+"Uttar Pradesh",Bulandshahar,Gulavati,"Bitter gourd","Bitter Gourd",FAQ,01/10/2025,1400,1600,1500
+"Uttar Pradesh",Bulandshahar,Gulavati,Colacasia,Other,FAQ,01/10/2025,1100,1300,1200
+"Uttar Pradesh",Bulandshahar,Gulavati,Lemon,Other,FAQ,01/10/2025,7000,7200,7100
+"Uttar Pradesh",Fatehpur,Fatehpur,Tomato,Deshi,FAQ,01/10/2025,2200,2400,2300
+"Uttar Pradesh",Hamirpur,Kurara,Wheat,Dara,FAQ,01/10/2025,2350,2400,2375
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,1900,1950,1930
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Garlic,Garlic,FAQ,01/10/2025,3500,3565,3530
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Onion,Red,FAQ,01/10/2025,2600,2670,2630
+"Uttar Pradesh",Lalitpur,Mehrauni,"Bengal Gram(Gram)(Whole)",999,Non-FAQ,01/10/2025,5000,5500,5300
+"Uttar Pradesh",Prayagraj,Ajuha,Onion,Red,FAQ,01/10/2025,1250,1400,1330
+"West Bengal",Darjeeling,Darjeeling,Ginger(Green),Other,FAQ,01/10/2025,6400,6600,6500
+"West Bengal",Darjeeling,Darjeeling,Potato,Jyoti,FAQ,01/10/2025,2100,2300,2200
+"West Bengal",Darjeeling,Karsiyang(Matigara),Carrot,Other,FAQ,01/10/2025,5400,5600,5500
+"West Bengal",Darjeeling,Karsiyang(Matigara),"French Beans (Frasbean)",Other,FAQ,01/10/2025,8000,9000,8500
+"West Bengal",Darjeeling,Karsiyang(Matigara),Tomato,Other,FAQ,01/10/2025,3800,4000,3900
+"West Bengal",Darjeeling,Siliguri,"Arhar Dal(Tur Dal)","Arhar Dal(Tur)",FAQ,01/10/2025,10300,10700,10500
+"West Bengal",Darjeeling,Siliguri,"Black Gram Dal (Urd Dal)","Black Gram Dal",FAQ,01/10/2025,10500,11000,10700
+"West Bengal",Darjeeling,Siliguri,Tomato,Hybrid,FAQ,01/10/2025,3000,3200,3100
+"West Bengal",Medinipur(E),Egra/contai,Potato,Jyoti,FAQ,01/10/2025,1400,1450,1425
+"West Bengal",Medinipur(E),Egra/contai,"Sweet Pumpkin","Sweet Pumpkin",FAQ,01/10/2025,1800,2000,1900
+"West Bengal",Medinipur(W),Ghatal,"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,7000,7200,7100
+"West Bengal",Medinipur(W),Ghatal,"Bitter gourd",Kareli,FAQ,01/10/2025,3400,3600,3500
+"West Bengal",Medinipur(W),Ghatal,Jute,TD-5,FAQ,01/10/2025,8100,8200,8150
+"West Bengal",Medinipur(W),Ghatal,Mustard,"Yellow (Black)",FAQ,01/10/2025,6400,6600,6500
+"West Bengal",Medinipur(W),Ghatal,Onion,Onion,FAQ,01/10/2025,1800,2000,1900
+"West Bengal",Medinipur(W),Ghatal,Paddy(Dhan)(Common),Common,FAQ,01/10/2025,2300,2350,2320
+"West Bengal","North 24 Parganas",Barasat,"Bitter gourd",Other,FAQ,01/10/2025,3500,3500,3500
+Bihar,Banka,Barahat,Onion,Medium,FAQ,01/10/2025,2300,2800,2500
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)",Banana,Amruthapani,Medium,01/10/2025,1100,1200,1100
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)",Brinjal,Other,FAQ,01/10/2025,1000,2500,2000
+Gujarat,Bharuch,Jambusar,Cotton,Other,FAQ,01/10/2025,5500,6500,6000
+Gujarat,Bharuch,Jambusar(Kaavi),"Bajra(Pearl Millet/Cumbu)",Other,FAQ,01/10/2025,2400,2800,2600
+Gujarat,Bharuch,Jambusar(Kaavi),Jowar(Sorghum),Other,FAQ,01/10/2025,3200,3600,3400
+Gujarat,"Chhota Udaipur",Kalediya,Cotton,"Shanker 6 (B) 30mm FIne",FAQ,01/10/2025,6900,7100,7050
+Gujarat,Jamnagar,Dhrol,Cotton,Other,FAQ,01/10/2025,5900,8410,7155
+Gujarat,Jamnagar,Dhrol,"Cummin Seed(Jeera)",Other,FAQ,01/10/2025,11375,16250,13815
+Gujarat,Jamnagar,Dhrol,"Green Gram (Moong)(Whole)",Other,FAQ,01/10/2025,4850,5300,5075
+Gujarat,Jamnagar,Dhrol,"Sesamum(Sesame,Gingelly,Til)",Other,FAQ,01/10/2025,5450,6000,5725
+Gujarat,Mehsana,Kadi,"Bajra(Pearl Millet/Cumbu)",Deshi,Non-FAQ,01/10/2025,2100,2250,2200
+Gujarat,Mehsana,Kadi,"Black Gram (Urd Beans)(Whole)","Black Gram (Whole)",Non-FAQ,01/10/2025,5000,7000,6700
+Gujarat,Mehsana,Kadi,"Castor Seed",Caster,FAQ,01/10/2025,6375,6375,6375
+Gujarat,Surat,Songadh,Guar,Gwar,FAQ,01/10/2025,5000,6120,5690
+Gujarat,Surat,Songadh(Umrada),"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,4650,5560,5050
+Gujarat,Surat,Songadh(Umrada),Guar,Guaar,FAQ,01/10/2025,5000,6120,5690
+Haryana,Gurgaon,Gurgaon,Brinjal,Brinjal,FAQ,01/10/2025,1000,2000,1500
+Haryana,Gurgaon,Gurgaon,Guava,Other,Large,01/10/2025,2000,4000,3000
+Haryana,Hissar,Hansi,Chikoos(Sapota),Other,Medium,01/10/2025,4000,6000,5000
+Haryana,Hissar,Hansi,Guava,Other,Medium,01/10/2025,3000,5000,4000
+Haryana,Kurukshetra,Pehowa,"Bottle gourd",Other,FAQ,01/10/2025,1400,1600,1500
+Haryana,Kurukshetra,Pehowa,Cauliflower,Other,FAQ,01/10/2025,1600,2500,2300
+Haryana,Panipat,Panipat,Onion,Other,FAQ,01/10/2025,500,1500,1000
+Haryana,Panipat,Panipat,Paddy(Dhan)(Basmati),1121,FAQ,01/10/2025,2700,2900,2800
+Haryana,Panipat,Panipat,Potato,Other,FAQ,01/10/2025,500,1500,1000
+Haryana,Panipat,Panipat(Baharpur),Paddy(Dhan)(Basmati),"Basmati 1509",FAQ,01/10/2025,2750,2950,2850
+"Himachal Pradesh",Kangra,Dharamshala,"Bitter gourd",Other,FAQ,01/10/2025,3500,3800,3650
+"Himachal Pradesh",Kangra,Dharamshala,"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,3200,3800,3500
+"Himachal Pradesh",Kangra,Dharamshala,Capsicum,Other,FAQ,01/10/2025,10000,11500,10750
+"Himachal Pradesh",Kangra,Dharamshala,Cauliflower,Other,FAQ,01/10/2025,7500,8500,8000
+"Himachal Pradesh",Kangra,Dharamshala,Garlic,Other,FAQ,01/10/2025,8000,12000,10000
+"Himachal Pradesh",Kangra,Dharamshala,"Mousambi(Sweet Lime)",Other,Medium,01/10/2025,5000,5500,5250
+"Himachal Pradesh",Kangra,Dharamshala,Potato,Other,FAQ,01/10/2025,1400,3000,2150
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Apple,"Kullu Royal Delicious",Medium,01/10/2025,4000,9500,7000
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,3500,5000,4200
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Cauliflower,Cauliflower,FAQ,01/10/2025,9500,11000,10200
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,4000,4500,4200
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Papaya,Other,Medium,01/10/2025,4000,4200,4100
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Tomato,Tomato,FAQ,01/10/2025,3100,3400,3200
+"Himachal Pradesh",Kangra,Palampur,"French Beans (Frasbean)",Other,FAQ,01/10/2025,8000,8500,8200
+"Himachal Pradesh",Kangra,Palampur,"Mousambi(Sweet Lime)",Other,Medium,01/10/2025,5000,5500,5200
+"Himachal Pradesh",Kangra,Palampur,Orange,Other,Medium,01/10/2025,8000,10000,9000
+"Himachal Pradesh",Kangra,Palampur,Pineapple,Other,Medium,01/10/2025,3800,4000,3900
+"Himachal Pradesh",Kangra,Palampur,Spinach,Spinach,FAQ,01/10/2025,6000,7000,6500
+"Himachal Pradesh",Una,Santoshgarh,Banana,Other,Large,01/10/2025,2700,3400,3050
+"Himachal Pradesh",Una,Santoshgarh,Cauliflower,Cauliflower,FAQ,01/10/2025,7000,7000,7000
+Karnataka,Bangalore,Ramanagara,Beans,"Beans (Whole)",Local,01/10/2025,4000,6000,5200
+Karnataka,Bangalore,Ramanagara,"Bhindi(Ladies Finger)",Bhindi,Local,01/10/2025,2000,2800,2400
+Karnataka,Bangalore,Ramanagara,"Chilly Capsicum","Chilly Capsicum",Local,01/10/2025,2400,3200,2800
+Karnataka,Bangalore,Ramanagara,Cucumbar(Kheera),Cucumbar,Local,01/10/2025,2000,2300,2200
+Karnataka,Bangalore,Ramanagara,Ridgeguard(Tori),Ridgeguard(Tori),Local,01/10/2025,3000,4500,4000
+Karnataka,Bangalore,Ramanagara,Thondekai,Thondekai,Local,01/10/2025,2400,3000,2800
+Kerala,Alappuzha,Chengannur,Amphophalus,Other,FAQ,01/10/2025,3800,4100,4000
+Kerala,Alappuzha,Chengannur,Ashgourd,Other,FAQ,01/10/2025,1800,2100,2000
+Kerala,Alappuzha,Chengannur,Carrot,Other,FAQ,01/10/2025,5800,6100,6000
+Kerala,Alappuzha,Chengannur,Snakeguard,Other,FAQ,01/10/2025,2800,3100,3000
+Kerala,Alappuzha,Cherthala,Beetroot,Other,FAQ,01/10/2025,4000,4200,4100
+Kerala,Alappuzha,Cherthala,"Bitter gourd",Other,FAQ,01/10/2025,4000,4200,4100
+Kerala,Alappuzha,Cherthala,Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,3000,3200,3100
+Kerala,Alappuzha,Cherthala,"Long Melon(Kakri)",Other,FAQ,01/10/2025,4000,4200,4100
+Kerala,Alappuzha,Cherthala,Onion,Big,FAQ,01/10/2025,2400,2600,2500
+Kerala,Alappuzha,Harippad,Cauliflower,Other,FAQ,01/10/2025,4000,4500,4000
+Kerala,Alappuzha,Harippad,Cowpea(Veg),Other,FAQ,01/10/2025,4000,4500,4000
+Kerala,Alappuzha,Harippad,Cucumbar(Kheera),Other,FAQ,01/10/2025,3000,3500,3000
+Kerala,Alappuzha,Harippad,"Green Chilli",Other,FAQ,01/10/2025,5000,5500,5000
+Kerala,Alappuzha,Harippad,Onion,Big,FAQ,01/10/2025,2200,2800,2200
+Kerala,Ernakulam,"Mazhuvannur VFPCK",Banana,Robusta,Large,01/10/2025,900,1500,1100
+Kerala,Ernakulam,"Mazhuvannur VFPCK","Elephant Yam (Suran)","Elephant Yam (Suran)",FAQ,01/10/2025,2400,3400,3200
+Kerala,Ernakulam,"Mazhuvannur VFPCK",Papaya,Other,Large,01/10/2025,1100,3600,1400
+Kerala,Kannur,"Pattiyam  VFPCK","Banana - Green","Banana - Green",FAQ,01/10/2025,5500,5500,5500
+Kerala,Kannur,Thalasserry,Onion,"1st Sort",FAQ,01/10/2025,1800,2300,2000
+Kerala,Kannur,Thalasserry,Potato,Other,FAQ,01/10/2025,2200,2500,2300
+Kerala,Kollam,Anchal,Amaranthus,Other,FAQ,01/10/2025,4200,4400,4300
+Kerala,Kollam,Anchal,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,4500,4700,4600
+Kerala,Kollam,Anchal,Carrot,Carrot,FAQ,01/10/2025,6500,6700,6600
+Kerala,Kollam,Anchal,Pineapple,Other,Medium,01/10/2025,5500,5700,5600
+Kerala,Kollam,Anchal,Snakeguard,Snakeguard,FAQ,01/10/2025,4500,4700,4600
+Kerala,Kottayam,Pampady,Cowpea(Veg),Other,FAQ,01/10/2025,3500,5000,4500
+Kerala,Kottayam,Pampady,Ginger(Green),"Green Ginger",FAQ,01/10/2025,12500,15000,14500
+Kerala,Kottayam,Pampady,"Indian Beans (Seam)",Other,FAQ,01/10/2025,4000,5500,5000
+Kerala,Kozhikode(Calicut),Mukkom,"Banana - Green","Banana - Green",FAQ,01/10/2025,4000,4300,4100
+Kerala,Kozhikode(Calicut),Mukkom,Brinjal,Brinjal,FAQ,01/10/2025,3000,3300,3100
+Kerala,Kozhikode(Calicut),Mukkom,Cabbage,Cabbage,FAQ,01/10/2025,2600,3000,2800
+Kerala,Kozhikode(Calicut),Mukkom,Onion,Onion,FAQ,01/10/2025,1900,2300,2100
+Kerala,Kozhikode(Calicut),Mukkom,Tomato,Tomato,FAQ,01/10/2025,2000,2300,2100
+Kerala,Thirssur,"KADUKUTTY VFPCK",Coconut,Big,FAQ,01/10/2025,7000,7900,7500
+Kerala,Thiruvananthapuram,"PAPPANCHANI VFPCK",Snakeguard,Other,FAQ,01/10/2025,38,40,39
+"Madhya Pradesh",Badwani,Sendhwa(F&V),"Green Chilli","Green Chilly",FAQ,01/10/2025,900,1600,1300
+"Madhya Pradesh",Bhopal,Bhopal,Onion,Onion,FAQ,01/10/2025,671,1000,1000
+"Madhya Pradesh",Damoh,Damoh,Wheat,"Mill Quality",Non-FAQ,01/10/2025,2455,2500,2500
+"Madhya Pradesh",Indore,Gautampura,Wheat,Wheat,FAQ,01/10/2025,2260,2260,2260
+"Madhya Pradesh",Indore,Sanwer,Soyabean,Soyabeen,FAQ,01/10/2025,3511,4200,4200
+"Madhya Pradesh",Khargone,Khargone,Maize,Local,Non-FAQ,01/10/2025,1365,1365,1365
+"Madhya Pradesh",Khargone,Segaon,Soyabean,Soyabeen,FAQ,01/10/2025,3650,3700,3700
+"Madhya Pradesh",Morena,Sabalgarh(F&V),Cauliflower,Other,FAQ,01/10/2025,1000,1800,1500
+"Madhya Pradesh",Sagar,Garhakota,Wheat,Wheat,FAQ,01/10/2025,2505,2505,2505
+"Madhya Pradesh",Ujjain,Tarana,Soyabean,Soyabeen,FAQ,01/10/2025,3550,3550,3550
+Maharashtra,Ahmednagar,Shrirampur,Cabbage,Other,Local,01/10/2025,400,600,500
+Maharashtra,Ahmednagar,Shrirampur,Pomegranate,Other,Local,01/10/2025,2000,3000,2500
+Maharashtra,Ahmednagar,Shrirampur,Seetapal,Other,Local,01/10/2025,2000,2500,2250
+Maharashtra,Ahmednagar,Shrirampur,Tomato,Other,Local,01/10/2025,1000,1200,1100
+Maharashtra,Mumbai,Mumbai,"Bhindi(Ladies Finger)",Other,Local,01/10/2025,5000,6000,5500
+Maharashtra,Mumbai,Mumbai,"Bottle gourd",Other,Local,01/10/2025,2000,2800,2400
+Maharashtra,Mumbai,Mumbai,Carrot,Other,Local,01/10/2025,2200,3200,2700
+Maharashtra,Mumbai,Mumbai,Lime,Other,Local,01/10/2025,1500,2500,2000
+Maharashtra,Pune,Indapur,Pomegranate,Other,Local,01/10/2025,1000,13500,3500
+Maharashtra,Pune,Pune(Pimpri),Brinjal,Other,Local,01/10/2025,2000,5000,3500
+Maharashtra,Pune,Pune(Pimpri),Cucumbar(Kheera),Other,Local,01/10/2025,1000,2000,1500
+Maharashtra,Satara,Vai,Cabbage,Other,Local,01/10/2025,1200,1500,1350
+Maharashtra,Satara,Vai,Ginger(Green),Other,Local,01/10/2025,3000,4500,3750
+Maharashtra,Satara,Vai,"Green Chilli",Other,Local,01/10/2025,3000,5000,4000
+Maharashtra,Satara,Vai,Tomato,Local,Local,01/10/2025,2000,3500,2750
+Maharashtra,Thane,Murbad,"Bhindi(Ladies Finger)",Other,Local,01/10/2025,3000,4000,3500
+Nagaland,Tsemenyu,Tsemenyu,Cabbage,Cabbage,FAQ,01/10/2025,2000,2500,2200
+Nagaland,Tsemenyu,Tsemenyu,Pumpkin,pumpkin-Organic,FAQ,01/10/2025,2000,2500,2300
+Odisha,Balasore,Jaleswar,"Bitter gourd","Bitter Gourd",FAQ,01/10/2025,2500,3500,3000
+Odisha,Balasore,Jaleswar,Cauliflower,Cauliflower,FAQ,01/10/2025,4000,5000,4500
+Odisha,Boudh,Boudh,Brinjal,Other,FAQ,01/10/2025,2500,3500,3000
+Punjab,Hoshiarpur,Mukerian,Cabbage,Other,FAQ,01/10/2025,1500,2500,2000
+Punjab,Hoshiarpur,Mukerian,Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,1600,2400,2000
+Punjab,Hoshiarpur,Mukerian,Onion,Onion,Non-FAQ,01/10/2025,1300,1500,1400
+Punjab,Hoshiarpur,Mukerian,Pomegranate,Pomogranate,Medium,01/10/2025,10000,12000,11000
+Punjab,Hoshiarpur,Mukerian,Potato,Potato,Non-FAQ,01/10/2025,1200,1400,1300
+Punjab,Ludhiana,Ludhiana,Ashgourd,Other,FAQ,01/10/2025,500,2200,1500
+Punjab,Ludhiana,Ludhiana,"Bitter gourd",Other,FAQ,01/10/2025,1400,2000,1700
+Punjab,Ludhiana,Ludhiana,"Bottle gourd",Other,FAQ,01/10/2025,300,1100,800
+Punjab,Ludhiana,Ludhiana,Carrot,Other,FAQ,01/10/2025,800,1500,1000
+Punjab,Ludhiana,Ludhiana,Colacasia,Other,FAQ,01/10/2025,800,1300,1000
+Punjab,Ludhiana,Ludhiana,Garlic,Other,FAQ,01/10/2025,2500,5000,4100
+Punjab,Ludhiana,Ludhiana,"Green Chilli",Other,FAQ,01/10/2025,1500,3000,2000
+Punjab,Ludhiana,Ludhiana,Onion,Other,FAQ,01/10/2025,500,1300,950
+Punjab,Ludhiana,Sahnewal,Potato,Potato,FAQ,01/10/2025,1100,1100,1100
+Punjab,Sangrur,Ahmedgarh,Banana,Other,Medium,01/10/2025,2500,2700,2700
+Punjab,Sangrur,Ahmedgarh,Onion,Other,FAQ,01/10/2025,2000,2200,2200
+Punjab,Sangrur,Ahmedgarh,Ridgeguard(Tori),Other,FAQ,01/10/2025,2500,2700,2500
+Punjab,Sangrur,Ahmedgarh,Tomato,Other,FAQ,01/10/2025,3000,3200,3200
+Punjab,Tarntaran,Patti,Apple,Other,Medium,01/10/2025,4000,5000,4500
+Punjab,Tarntaran,Patti,"Bitter gourd",Other,FAQ,01/10/2025,1500,2000,1800
+Punjab,Tarntaran,Patti,Cauliflower,Other,FAQ,01/10/2025,4000,5000,4500
+Punjab,Tarntaran,Patti,Garlic,Other,FAQ,01/10/2025,5000,5800,5500
+Punjab,Tarntaran,Patti,Potato,Other,FAQ,01/10/2025,600,700,650
+Punjab,Tarntaran,Tarantaran,Cauliflower,Other,FAQ,01/10/2025,2600,3200,3000
+Punjab,Tarntaran,Tarantaran,"Green Chilli",Other,FAQ,01/10/2025,3000,4000,3500
+Punjab,Tarntaran,Tarantaran,Paddy(Dhan)(Common),Other,FAQ,01/10/2025,2389,2389,2389
+Punjab,Tarntaran,Tarantaran,Tomato,Other,FAQ,01/10/2025,2600,2800,2700
+Rajasthan,Beawar,Beawar,Jowar(Sorghum),Other,FAQ,01/10/2025,2200,2350,2275
+Rajasthan,Chittorgarh,Kapasan,Wheat,Lokwan,FAQ,01/10/2025,2400,2600,2500
+Rajasthan,Dungarpur,Dungarpur,Potato,"(Red Nanital)",FAQ,01/10/2025,1200,1500,1350
+Rajasthan,Ganganagar,"Sriganganagar (F&V)","Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,2400,2800,2600
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Cabbage,Other,FAQ,01/10/2025,2000,2400,2200
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Cucumbar(Kheera),Other,FAQ,01/10/2025,1500,1900,1700
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Garlic,Garlic,FAQ,01/10/2025,7000,7400,7200
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Potato,Other,FAQ,01/10/2025,800,1000,900
+Rajasthan,Ganganagar,Suratgarh,Mustard,Other,FAQ,01/10/2025,6151,6243,6187
+Rajasthan,"Jaipur Rural",Bassi,Groundnut,Other,FAQ,01/10/2025,3200,4211,3705
+Telangana,Khammam,Sattupalli,Paddy(Dhan)(Common),Common,Non-FAQ,01/10/2025,2200,2320,2300
+Tripura,"North Tripura",Dasda,"Masur Dal","Masur Dal",FAQ,01/10/2025,8500,9500,9000
+Tripura,"North Tripura",Dasda,Onion,Onion,FAQ,01/10/2025,2700,2900,2800
+Tripura,"North Tripura",Dasda,Potato,Local,FAQ,01/10/2025,1700,1900,1800
+Tripura,"North Tripura",Dasda,Rice,Masuri,FAQ,01/10/2025,3300,3400,3350
+Tripura,"South District",Barpathari,"Pointed gourd (Parval)","Pointed gourd (Parval)",FAQ,01/10/2025,5400,5600,5500
+"Uttar Pradesh",Badaun,Visoli,Paddy(Dhan)(Common),Sarvati,FAQ,01/10/2025,2200,2250,2200
+"Uttar Pradesh",Bulandshahar,Gulavati,Garlic,Desi,FAQ,01/10/2025,5000,5200,5100
+"Uttar Pradesh",Bulandshahar,Gulavati,Ginger(Green),"Green Ginger",FAQ,01/10/2025,6000,6200,6100
+"Uttar Pradesh",Etah,Aliganj,Maize,Hybrid,FAQ,01/10/2025,1850,1900,1890
+"Uttar Pradesh",Fatehpur,Fatehpur,Onion,Red,FAQ,01/10/2025,1280,1400,1345
+"Uttar Pradesh",Fatehpur,Fatehpur,Potato,Desi,FAQ,01/10/2025,870,1030,955
+"Uttar Pradesh",Hathras,Shadabad,Potato,Desi,FAQ,01/10/2025,700,800,750
+"Uttar Pradesh",Hathras,Sikandraraau,Wheat,Dara,FAQ,01/10/2025,2450,2530,2485
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,2200,2250,2230
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,"Green Chilli","Green Chilly",FAQ,01/10/2025,4500,4574,4530
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Gur(Jaggery),Khandsari,FAQ,01/10/2025,3440,3530,3480
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,"Pointed gourd (Parval)",Other,FAQ,01/10/2025,2100,2145,2122
+"Uttar Pradesh",Mainpuri,Ghiraur,Onion,Red,FAQ,01/10/2025,1175,1375,1275
+"Uttar Pradesh",Mainpuri,Ghiraur,Potato,Local,FAQ,01/10/2025,970,1170,1070
+"Uttar Pradesh",Prayagraj,Ajuha,Potato,Desi,FAQ,01/10/2025,900,1000,950
+"Uttar Pradesh",Rampur,Shahabad,Wood,Other,FAQ,01/10/2025,500,900,700
+"Uttar Pradesh",Sitapur,Sitapur,Onion,Red,FAQ,01/10/2025,1100,1450,1320
+"Uttar Pradesh",Sitapur,Sitapur,Tomato,Hybrid,FAQ,01/10/2025,1600,2500,2280
+"West Bengal",Darjeeling,Darjeeling,Onion,Other,FAQ,01/10/2025,2600,2800,2700
+"West Bengal",Darjeeling,Siliguri,"Masur Dal","Masur Dal",FAQ,01/10/2025,11800,12000,11900
+"West Bengal",Darjeeling,Siliguri,Onion,Other,FAQ,01/10/2025,1700,1900,1800
+"West Bengal",Darjeeling,Siliguri,Rice,Fine(Basmati),FAQ,01/10/2025,4600,4800,4700
+"West Bengal",Medinipur(E),Egra/contai,Tomato,Tomato,FAQ,01/10/2025,2000,2200,2100
+"West Bengal",Medinipur(W),Ghatal,Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,3400,3600,3500
+"West Bengal",Medinipur(W),Ghatal,"Green Chilli","Green Chilly",FAQ,01/10/2025,8000,8200,8100
+"West Bengal","North 24 Parganas",Barasat,Brinjal,Other,FAQ,01/10/2025,5000,5000,5000
+"West Bengal","North 24 Parganas",Barasat,Pumpkin,Other,FAQ,01/10/2025,2000,2000,2000
+"Andhra Pradesh",Anantapur,Anantapur,"Mousambi(Sweet Lime)",Mousambi,Medium,01/10/2025,800,1600,1000
+"Andhra Pradesh",Nellore,Atmakur(SPS),Paddy(Dhan)(Common),MTU-1010,FAQ,01/10/2025,2300,2400,2320
+Gujarat,Amreli,Damnagar,Cabbage,Cabbage,FAQ,01/10/2025,300,1050,750
+Gujarat,Amreli,Damnagar,Guar,Gwar,FAQ,01/10/2025,3850,5050,4600
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)",Guar,Other,FAQ,01/10/2025,5000,8000,7000
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)",Onion,Other,FAQ,01/10/2025,1000,1800,1400
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)",Tinda,Other,FAQ,01/10/2025,3000,4000,3400
+Gujarat,Bharuch,Jambusar,"Arhar (Tur/Red Gram)(Whole)",Other,FAQ,01/10/2025,6600,7400,7000
+Gujarat,"Chhota Udaipur","Hadad    ",Cotton,"Shanker 6 (B) 30mm FIne",FAQ,01/10/2025,6900,7100,7050
+Gujarat,Rajkot,Dhoraji,Groundnut,Local,Non-FAQ,01/10/2025,3555,4730,4505
+Gujarat,Rajkot,Dhoraji,Wheat,Lokwan,Non-FAQ,01/10/2025,2500,2585,2585
+Haryana,Gurgaon,Gurgaon,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,1500,2500,2000
+Haryana,Gurgaon,Gurgaon,"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,1000,2000,1500
+Haryana,Gurgaon,Gurgaon,Cabbage,Other,FAQ,01/10/2025,1000,2000,1500
+Haryana,Gurgaon,Gurgaon,Potato,Other,FAQ,01/10/2025,1000,1400,1200
+Haryana,Hissar,Hansi,Colacasia,Other,FAQ,01/10/2025,2000,3000,2500
+Haryana,Hissar,Hansi,Garlic,Other,FAQ,01/10/2025,6000,10000,8000
+Haryana,Hissar,Hansi,Lemon,Other,FAQ,01/10/2025,3000,5000,4000
+Haryana,Hissar,Hansi,Onion,Other,FAQ,01/10/2025,1500,2500,2000
+Haryana,Hissar,Hansi,Pear(Marasebu),Other,Medium,01/10/2025,4000,8000,6000
+Haryana,Hissar,Hansi,Pineapple,Other,Medium,01/10/2025,3000,3500,3300
+Haryana,Hissar,Hansi,Spinach,Other,FAQ,01/10/2025,2000,3000,2500
+Haryana,Kurukshetra,Pehowa,Onion,Other,FAQ,01/10/2025,1500,1560,1500
+Haryana,Kurukshetra,Pehowa,Potato,Other,FAQ,01/10/2025,1200,1320,1200
+Haryana,Mahendragarh-Narnaul,Narnaul,Apple,Apple,Medium,01/10/2025,5000,8000,7000
+Haryana,Mahendragarh-Narnaul,Narnaul,"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,1000,1500,1200
+Haryana,Mahendragarh-Narnaul,Narnaul,Capsicum,Capsicum,FAQ,01/10/2025,4000,4000,4000
+Haryana,Mahendragarh-Narnaul,Narnaul,Cauliflower,Cauliflower,FAQ,01/10/2025,1500,2500,2000
+Haryana,Mahendragarh-Narnaul,Narnaul,Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,1000,3000,2000
+Haryana,Mahendragarh-Narnaul,Narnaul,Pomegranate,Pomogranate,Medium,01/10/2025,6000,10000,10000
+Haryana,Mahendragarh-Narnaul,Narnaul,"Tender Coconut","Tender Coconut",Medium,01/10/2025,5000,5000,5000
+Haryana,Panipat,Panipat,Cabbage,Other,FAQ,01/10/2025,1000,2000,1500
+Haryana,Panipat,Panipat,Chikoos(Sapota),Other,Medium,01/10/2025,3000,3400,3200
+Haryana,Panipat,Panipat,Cucumbar(Kheera),Other,FAQ,01/10/2025,800,2000,1400
+"Himachal Pradesh",Kangra,Dharamshala,Coriander(Leaves),Other,FAQ,01/10/2025,18000,22000,20000
+"Himachal Pradesh",Kangra,Dharamshala,Onion,Other,FAQ,01/10/2025,2100,2300,2200
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,3600,4000,3800
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),"Bitter gourd","Bitter Gourd",FAQ,01/10/2025,3800,4200,4000
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Capsicum,Capsicum,FAQ,01/10/2025,11500,13000,12500
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Onion,"1st Sort",FAQ,01/10/2025,2000,2100,2050
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Orange,Medium,Medium,01/10/2025,9000,11000,10000
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),"Persimon(Japani Fal)",Other,Medium,01/10/2025,6500,8000,7200
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Potato,Potato,FAQ,01/10/2025,1400,3200,2200
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Spinach,Other,FAQ,01/10/2025,6500,7500,7000
+"Himachal Pradesh",Kangra,Palampur,"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,3200,4500,4000
+"Himachal Pradesh",Kangra,Palampur,Colacasia,Colacasia,FAQ,01/10/2025,3000,3200,3100
+"Himachal Pradesh",Kangra,Palampur,Garlic,Average,FAQ,01/10/2025,9000,14000,11000
+"Himachal Pradesh",Kangra,Palampur,Guava,Other,Medium,01/10/2025,7000,8000,7500
+"Himachal Pradesh",Kangra,Palampur,"Peas Wet",Other,FAQ,01/10/2025,16000,17000,16500
+"Himachal Pradesh",Kangra,Palampur,Potato,Other,FAQ,01/10/2025,1200,3000,2000
+"Himachal Pradesh",Kangra,Palampur,"Sponge gourd",Other,FAQ,01/10/2025,3000,3500,3200
+"Himachal Pradesh",Una,Santoshgarh,"Bitter gourd","Bitter Gourd",FAQ,01/10/2025,2500,2500,2500
+"Himachal Pradesh",Una,Santoshgarh,Coriander(Leaves),Coriander,FAQ,01/10/2025,18000,19000,18500
+"Himachal Pradesh",Una,Santoshgarh,Tomato,Tomato,FAQ,01/10/2025,2600,3000,2800
+Karnataka,Bangalore,Ramanagara,Brinjal,Brinjal,Local,01/10/2025,1000,1600,1400
+Karnataka,Bangalore,Ramanagara,Cabbage,Cabbage,Local,01/10/2025,800,1000,900
+Karnataka,Bangalore,Ramanagara,Cauliflower,Cauliflower,Local,01/10/2025,1600,2400,2000
+Karnataka,Bangalore,Ramanagara,Ginger(Green),"Green Ginger",Local,01/10/2025,4000,5500,5000
+Karnataka,Bangalore,Ramanagara,"Green Chilli","Green Chilly",Local,01/10/2025,2400,4400,3500
+Karnataka,Bangalore,Ramanagara,"Knool Khol","Knool Khol",Local,01/10/2025,4000,6000,5500
+Karnataka,Bangalore,Ramanagara,Seemebadnekai,Seemebadanekai,Local,01/10/2025,1000,1600,1300
+Karnataka,Bangalore,Ramanagara,Snakeguard,Snakeguard,Local,01/10/2025,1000,1600,1400
+Karnataka,Bangalore,Ramanagara,"Sweet Pumpkin","Sweet Pumpkin",Local,01/10/2025,2000,2800,2400
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,01/10/2025,800,1600,1200
+Kerala,Alappuzha,Chengannur,Brinjal,Brinjal,FAQ,01/10/2025,3800,4100,4000
+Kerala,Alappuzha,Chengannur,Capsicum,Other,FAQ,01/10/2025,0,0,7000
+Kerala,Alappuzha,Chengannur,Garlic,Garlic,FAQ,01/10/2025,0,0,10000
+Kerala,Alappuzha,Chengannur,Lemon,Lemon,FAQ,01/10/2025,0,0,8000
+Kerala,Alappuzha,Cherthala,Amaranthus,Other,FAQ,01/10/2025,6000,6200,6100
+Kerala,Alappuzha,Cherthala,"Banana - Green","Banana - Green",FAQ,01/10/2025,3400,3600,3500
+Kerala,Alappuzha,Cherthala,Carrot,Carrot,FAQ,01/10/2025,4300,4500,4400
+Kerala,Alappuzha,Cherthala,Cowpea(Veg),"Cowpea (Veg)",FAQ,01/10/2025,3600,4000,3800
+Kerala,Alappuzha,Cherthala,Tomato,Other,FAQ,01/10/2025,3500,4000,3600
+Kerala,Alappuzha,Harippad,Banana,"Nendra Bale",Medium,01/10/2025,4500,5000,4500
+Kerala,Alappuzha,Harippad,"Banana - Green",Other,FAQ,01/10/2025,4000,4600,4000
+Kerala,Alappuzha,Harippad,Cabbage,Other,FAQ,01/10/2025,4000,4500,4000
+Kerala,Alappuzha,Harippad,Ginger(Green),Other,FAQ,01/10/2025,5000,5500,5000
+Kerala,Ernakulam,"Mazhuvannur VFPCK",Banana,Palayamthodan,Large,01/10/2025,900,2500,1600
+Kerala,Ernakulam,"Mazhuvannur VFPCK",Banana,Poovan,Large,01/10/2025,1200,4600,2800
+Kerala,Ernakulam,"Mazhuvannur VFPCK",Snakeguard,Other,FAQ,01/10/2025,2100,2100,2100
+Kerala,Kannur,Thalasserry,Banana,Other,Small,01/10/2025,4800,5200,5000
+Kerala,Kannur,Thalasserry,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,3400,3800,3500
+Kerala,Kannur,Thalasserry,Carrot,Carrot,FAQ,01/10/2025,5800,6300,6000
+Kerala,Kannur,Thalasserry,Snakeguard,Other,FAQ,01/10/2025,2800,3200,3000
+Kerala,Kollam,Anchal,Cucumbar(Kheera),Other,FAQ,01/10/2025,1800,2000,1900
+Kerala,Kottayam,Pampady,"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,3200,4500,4000
+Kerala,Kottayam,Pampady,Cauliflower,Other,FAQ,01/10/2025,4000,5500,5000
+Kerala,Kottayam,Pampady,Coconut,Coconut,FAQ,01/10/2025,7300,8300,8000
+Kerala,Kottayam,Pampady,Cucumbar(Kheera),Other,FAQ,01/10/2025,3000,4500,4000
+Kerala,Kottayam,Pampady,"Green Chilli","Green Chilly",FAQ,01/10/2025,6500,8000,7500
+Kerala,Kottayam,Pampady,"Mango (Raw-Ripe)",Other,FAQ,01/10/2025,7500,9000,8500
+Kerala,Kottayam,Pampady,Tapioca,Tapioca,FAQ,01/10/2025,2500,4000,3500
+Kerala,Kottayam,Pampady,Tomato,Other,FAQ,01/10/2025,2800,4000,3000
+Kerala,Kozhikode(Calicut),Mukkom,Amaranthus,Amaranthus,FAQ,01/10/2025,3300,3500,3400
+Kerala,Kozhikode(Calicut),Mukkom,Ashgourd,Other,FAQ,01/10/2025,1700,2000,1800
+Kerala,Kozhikode(Calicut),Mukkom,"Bitter gourd","Bitter Gourd",FAQ,01/10/2025,5000,5400,5200
+Kerala,Kozhikode(Calicut),Mukkom,"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,3000,3300,3100
+Kerala,Kozhikode(Calicut),Mukkom,Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,2200,2500,2300
+Kerala,Kozhikode(Calicut),Mukkom,Grapes,Other,Large,01/10/2025,8000,9000,8500
+Kerala,Pathanamthitta,"Mallappally  VFPCK",Banana,"Nendra Bale",Large,01/10/2025,3400,3600,3500
+Kerala,Thirssur,"KADUKUTTY VFPCK",Banana,Palayamthodan,Large,01/10/2025,1800,2200,2000
+"Madhya Pradesh",Badwani,Sendhwa(F&V),"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,700,1700,1400
+"Madhya Pradesh",Badwani,Sendhwa(F&V),"Bitter gourd","Bitter Gourd",FAQ,01/10/2025,800,1300,1100
+"Madhya Pradesh",Badwani,Sendhwa(F&V),Cabbage,Cabbage,FAQ,01/10/2025,700,1200,1000
+"Madhya Pradesh",Badwani,Sendhwa(F&V),Tomato,Hybrid,Non-FAQ,01/10/2025,900,1800,1500
+"Madhya Pradesh",Chhatarpur,Badamalhera,Wheat,"Mill Quality",FAQ,01/10/2025,24,2510,2510
+"Madhya Pradesh",Dhar,Gandhwani,Soyabean,Soyabeen,FAQ,01/10/2025,3500,3500,3500
+"Madhya Pradesh",Indore,Mhow,Soyabean,Soyabeen,FAQ,01/10/2025,4171,4171,4171
+"Madhya Pradesh",Katni,Katni,Wheat,"Mill Quality",Non-FAQ,01/10/2025,2460,2485,2460
+"Madhya Pradesh",Khandwa,Pandhana,Soyabean,Yellow,FAQ,01/10/2025,3510,3510,3510
+"Madhya Pradesh",Khargone,Sanawad,Cotton,"Without Ginned Cotton",FAQ,01/10/2025,5235,5685,5685
+Maharashtra,Ahmednagar,Shrirampur,"Chilly Capsicum",Other,Local,01/10/2025,3000,3500,3250
+Maharashtra,Jalgaon,Jalgaon(Masawat),"Bajra(Pearl Millet/Cumbu)",Other,Non-FAQ,01/10/2025,2600,2600,2600
+Maharashtra,Nagpur,Kalmeshwar,Cauliflower,Other,Local,01/10/2025,1565,2000,1845
+Maharashtra,Nagpur,Kalmeshwar,"Green Chilli",Other,Local,01/10/2025,2530,3000,2850
+Maharashtra,Pune,Pune(Pimpri),"Bottle gourd",Other,Local,01/10/2025,2000,4000,3000
+Maharashtra,Pune,Pune(Pimpri),Coriander(Leaves),Other,Local,01/10/2025,7,10,9
+Maharashtra,Pune,Pune(Pimpri),"Green Chilli",Other,Local,01/10/2025,6000,6000,6000
+Maharashtra,Raigad,Mangaon,Rice,Other,Local,01/10/2025,1900,4800,3800
+Maharashtra,Raigad,Murud,Rice,Other,Local,01/10/2025,2500,2700,2600
+Maharashtra,Thane,Ulhasnagar,Rice,Other,Local,01/10/2025,3500,5500,4500
+Nagaland,Tsemenyu,Tsemenyu,Ashgourd,Ashgourd,FAQ,01/10/2025,2000,2500,2200
+Nagaland,Tsemenyu,Tsemenyu,Banana,Banana-Organic,Medium,01/10/2025,4500,5500,5000
+Odisha,Balasore,Jaleswar,Cucumbar(Kheera),Cucumbar,FAQ,01/10/2025,2000,3000,2500
+Odisha,Balasore,Jaleswar,Drumstick,Drumstick,FAQ,01/10/2025,8000,10000,9000
+Odisha,Balasore,Jaleswar,Garlic,Other,FAQ,01/10/2025,6300,7000,6500
+Odisha,Balasore,Jaleswar,Ginger(Dry),Other,FAQ,01/10/2025,3500,4500,4000
+Odisha,Balasore,Jaleswar,Onion,Other,FAQ,01/10/2025,1300,1800,1500
+Odisha,Boudh,Boudh,"Banana - Green","Banana - Green",FAQ,01/10/2025,3500,4500,4000
+Odisha,Boudh,Boudh,Cabbage,Other,FAQ,01/10/2025,3500,4200,4000
+Odisha,Boudh,Boudh,Potato,Other,FAQ,01/10/2025,1800,2500,2000
+Odisha,Boudh,Boudh,Pumpkin,Other,FAQ,01/10/2025,1200,2000,1500
+Punjab,Hoshiarpur,Mukerian,Apple,Apple,Medium,01/10/2025,10000,12000,11000
+Punjab,Hoshiarpur,Mukerian,Capsicum,Capsicum,FAQ,01/10/2025,7000,8000,7500
+Punjab,Hoshiarpur,Mukerian,Cauliflower,Cauliflower,FAQ,01/10/2025,3500,5500,4500
+Punjab,Hoshiarpur,Mukerian,Papaya,Papaya,Medium,01/10/2025,2500,3500,3000
+Punjab,Hoshiarpur,Mukerian,"Tender Coconut","Tender Coconut",Medium,01/10/2025,450,550,500
+Punjab,Hoshiarpur,Mukerian,Tomato,Tomato,Non-FAQ,01/10/2025,1500,2300,1800
+Punjab,Ludhiana,Doraha,Raddish,Raddish,FAQ,01/10/2025,200,2000,200
+Punjab,Ludhiana,Ludhiana,Cauliflower,Other,FAQ,01/10/2025,1000,4000,1500
+Punjab,Ludhiana,Ludhiana,Cucumbar(Kheera),Other,FAQ,01/10/2025,500,2000,1000
+Punjab,Ludhiana,Ludhiana,Ginger(Dry),Other,FAQ,01/10/2025,2300,3200,2700
+Punjab,Ludhiana,Ludhiana,"Mousambi(Sweet Lime)",Other,Medium,01/10/2025,2000,3000,2700
+Punjab,Ludhiana,Ludhiana,Pear(Marasebu),Other,Medium,01/10/2025,1500,4000,3000
+Punjab,Ludhiana,Ludhiana,Pomegranate,Other,Medium,01/10/2025,3000,7000,5000
+Punjab,Sangrur,Ahmedgarh,Apple,American,Medium,01/10/2025,5000,5500,5500
+Punjab,Tarntaran,Patti,Brinjal,Other,FAQ,01/10/2025,1200,1600,1400
+Punjab,Tarntaran,Patti,Ginger(Dry),Other,FAQ,01/10/2025,2500,3000,2800
+Punjab,Tarntaran,Patti,"Round gourd",Other,FAQ,01/10/2025,1000,1400,1200
+Punjab,Tarntaran,Tarantaran,Onion,Other,FAQ,01/10/2025,1300,1600,1500
+Punjab,Tarntaran,Tarantaran,Paddy(Dhan)(Basmati),"Basmati 1509",FAQ,01/10/2025,2600,3284,3050
+Rajasthan,Beawar,Beawar,"Bajra(Pearl Millet/Cumbu)",Bold,FAQ,01/10/2025,2200,3000,2600
+Rajasthan,Beawar,Beawar,"Cummin Seed(Jeera)",Other,FAQ,01/10/2025,16000,18000,17000
+Rajasthan,Dungarpur,Dungarpur,Onion,"1st Sort",FAQ,01/10/2025,2000,2500,2200
+Rajasthan,Ganganagar,"Sriganganagar (F&V)","Green Peas","Green Peas",FAQ,01/10/2025,9800,10200,10000
+Rajasthan,Ganganagar,"Sriganganagar (F&V)","Mousambi(Sweet Lime)",Mosambi-Organic,Medium,01/10/2025,2800,3200,3000
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Pumpkin,Other,FAQ,01/10/2025,800,1000,900
+Rajasthan,Ganganagar,Suratgarh,"Green Gram (Moong)(Whole)",Other,FAQ,01/10/2025,3500,7115,5950
+Rajasthan,Hanumangarh,Rawatsar,Tomato,Deshi,FAQ,01/10/2025,1800,1800,1800
+Rajasthan,"Jaipur Rural",Bassi,"Barley (Jau)",Other,Non-FAQ,01/10/2025,2174,2210,2192
+Rajasthan,"Jaipur Rural",Bassi,Potato,Other,Non-FAQ,01/10/2025,2000,2400,2200
+Rajasthan,Rajsamand,Rajsamand,Onion,Onion,FAQ,01/10/2025,1200,1400,1300
+Telangana,"Ranga Reddy",Chevella,Brinjal,Other,FAQ,01/10/2025,4000,4000,4000
+Telangana,Warangal,Jangaon,Maize,Local,Non-FAQ,01/10/2025,2225,2225,2225
+Tripura,"North Tripura",Dasda,Brinjal,Round/Long,FAQ,01/10/2025,3000,3400,3200
+"Uttar Pradesh",Badaun,Babrala,Paddy(Dhan)(Common),Common,Non-FAQ,01/10/2025,2330,2350,2340
+"Uttar Pradesh",Badaun,Babrala,Potato,Other,Non-FAQ,01/10/2025,680,700,690
+"Uttar Pradesh",Badaun,Babrala,Wood,Eucalyptus,FAQ,01/10/2025,580,600,590
+"Uttar Pradesh",Bulandshahar,Gulavati,Brinjal,Other,FAQ,01/10/2025,600,800,700
+"Uttar Pradesh",Bulandshahar,Gulavati,"Sponge gourd",Other,FAQ,01/10/2025,1200,1400,1300
+"Uttar Pradesh",Hamirpur,Kurara,Peas(Dry),Peas(Dry),FAQ,01/10/2025,3100,3200,3150
+"Uttar Pradesh",Hathras,Sikandraraau,Paddy(Dhan)(Basmati),"Basmati 1509",FAQ,01/10/2025,2300,2900,2680
+"Uttar Pradesh","Jalaun (Orai)",Ait,Wheat,Dara,FAQ,01/10/2025,2500,2540,2520
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Apple,"Kasmir/Shimla - II",Medium,01/10/2025,9100,9186,9140
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Ridgeguard(Tori),Ridgeguard(Tori),FAQ,01/10/2025,1400,1440,1420
+"Uttar Pradesh",Lalitpur,Mehrauni,"Barley (Jau)",Dara,Non-FAQ,01/10/2025,1800,2100,1900
+"Uttar Pradesh",Lalitpur,Mehrauni,Peas(Dry),Other,FAQ,01/10/2025,3000,3200,3100
+"Uttar Pradesh",Mainpuri,Ghiraur,Tomato,Hybrid,FAQ,01/10/2025,2040,2240,2140
+"Uttar Pradesh",Prayagraj,Ajuha,Tomato,Deshi,FAQ,01/10/2025,2240,2370,2300
+"West Bengal",Darjeeling,Karsiyang(Matigara),Potato,Jyoti,FAQ,01/10/2025,1900,2100,2000
+"West Bengal",Darjeeling,Siliguri,"Green Gram Dal (Moong Dal)","Green Gram Dal",FAQ,01/10/2025,9600,9800,9700
+"West Bengal",Darjeeling,Siliguri,Potato,Jyoti,FAQ,01/10/2025,1170,1200,1180
+"West Bengal",Medinipur(E),Egra/contai,Brinjal,Brinjal,FAQ,01/10/2025,3000,3200,3100
+"West Bengal",Medinipur(E),Egra/contai,Rice,Fine,FAQ,01/10/2025,4600,4800,4700
+"West Bengal",Medinipur(W),Ghatal,Brinjal,Brinjal,FAQ,01/10/2025,4100,4300,4200
+"West Bengal",Medinipur(W),Ghatal,Carrot,Carrot,FAQ,01/10/2025,4100,4300,4200
+"West Bengal",Medinipur(W),Ghatal,Pumpkin,Other,FAQ,01/10/2025,2000,2200,2100
+"West Bengal",Medinipur(W),Ghatal,Rice,Common,FAQ,01/10/2025,3600,3800,3700
+"West Bengal",Medinipur(W),Ghatal,"Sweet Pumpkin",Other,FAQ,01/10/2025,3000,3200,3100
+"West Bengal",Medinipur(W),Ghatal,Tomato,Local,FAQ,01/10/2025,3400,3600,3500
+"West Bengal","North 24 Parganas",Barasat,Potato,Other,FAQ,01/10/2025,1500,1500,1500
+"West Bengal","North 24 Parganas",Barasat,Tomato,Other,FAQ,01/10/2025,3000,3000,3000
+"Andhra Pradesh",Chittor,Kalikiri,Tomato,Hybrid,FAQ,01/10/2025,1000,1400,1200
+Gujarat,Amreli,Damnagar,"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,1250,2050,1800
+Gujarat,Amreli,Damnagar,Tomato,Local,Non-FAQ,01/10/2025,1650,2550,2200
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)","Bottle gourd","Bottle Gourd",FAQ,01/10/2025,2000,4500,3500
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)",Cauliflower,Other,FAQ,01/10/2025,4000,5000,4500
+Gujarat,Anand,"Khambhat(Veg Yard Khambhat)",Tomato,Other,FAQ,01/10/2025,2500,3500,3000
+Gujarat,Bharuch,Jambusar,"Castor Seed",Other,FAQ,01/10/2025,5400,5800,5600
+Gujarat,Bharuch,Jambusar,Maize,Other,FAQ,01/10/2025,1800,2200,2000
+Gujarat,Bharuch,Jambusar,Wheat,Other,FAQ,01/10/2025,2600,3400,3000
+Gujarat,Bharuch,Jambusar(Kaavi),"Arhar (Tur/Red Gram)(Whole)",Other,FAQ,01/10/2025,6800,7600,7200
+Gujarat,Bharuch,Jambusar(Kaavi),Cotton,Other,FAQ,01/10/2025,5800,6400,6000
+Gujarat,"Chhota Udaipur",Bodeliu,Cotton,"Shanker 6 (B) 30mm FIne",FAQ,01/10/2025,6900,7125,7075
+Gujarat,"Chhota Udaipur","Modasar        ",Cotton,"Shanker 6 (B) 30mm FIne",FAQ,01/10/2025,6900,7150,7050
+Gujarat,Mehsana,Kadi,"Bajra(Pearl Millet/Cumbu)",Deshi,FAQ,01/10/2025,2500,2670,2630
+Gujarat,Mehsana,Kadi,Wheat,Deshi,FAQ,01/10/2025,2525,2640,2600
+Gujarat,Narmada,Rajpipla,Banana,Other,Large,01/10/2025,1520,2380,1950
+Gujarat,Rajkot,Dhoraji,Cotton,"H.B (Unginned)",Non-FAQ,01/10/2025,6080,7605,7105
+Haryana,Gurgaon,Gurgaon,Apple,Other,Large,01/10/2025,3000,5000,4000
+Haryana,Gurgaon,Gurgaon,Carrot,Other,FAQ,01/10/2025,1500,2500,2000
+Haryana,Gurgaon,Gurgaon,Onion,Other,FAQ,01/10/2025,2000,4000,3000
+Haryana,Gurgaon,Gurgaon,Tomato,Other,FAQ,01/10/2025,1500,2500,2000
+Haryana,Hissar,Hansi,Brinjal,Other,FAQ,01/10/2025,2000,2500,2300
+Haryana,Hissar,Hansi,Cabbage,Other,FAQ,01/10/2025,2000,3000,2500
+Haryana,Hissar,Hansi,Cauliflower,Other,FAQ,01/10/2025,4000,5000,4500
+Haryana,Hissar,Hansi,Cucumbar(Kheera),Other,FAQ,01/10/2025,2000,4000,3000
+Haryana,Hissar,Hansi,Ginger(Dry),Other,FAQ,01/10/2025,6000,7000,6500
+Haryana,Hissar,Hansi,"Mousambi(Sweet Lime)",Other,Medium,01/10/2025,3000,5000,4000
+Haryana,Hissar,Hansi,Raddish,Other,FAQ,01/10/2025,2000,2500,2300
+Haryana,Hissar,Hansi,Ridgeguard(Tori),Other,FAQ,01/10/2025,3000,4000,3500
+Haryana,Mahendragarh-Narnaul,Narnaul,"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,2000,3000,2500
+Haryana,Mahendragarh-Narnaul,Narnaul,Ginger(Green),"Green Ginger",FAQ,01/10/2025,3000,4000,3500
+Haryana,Mahendragarh-Narnaul,Narnaul,Orange,Orange,Medium,01/10/2025,4000,4000,4000
+Haryana,Mahendragarh-Narnaul,Narnaul,Spinach,Spinach,FAQ,01/10/2025,1000,2000,2000
+Haryana,Mahendragarh-Narnaul,Narnaul,Tinda,Tinda,FAQ,01/10/2025,2000,4000,3500
+Haryana,Mahendragarh-Narnaul,Narnaul,Tomato,Tomato,FAQ,01/10/2025,2000,3000,2500
+Haryana,Panipat,Panipat,Apple,Other,Medium,01/10/2025,2000,6000,4000
+Haryana,Panipat,Panipat,Banana,Other,Medium,01/10/2025,2200,2600,2400
+Haryana,Panipat,Panipat,Raddish,Other,FAQ,01/10/2025,800,1600,1200
+Haryana,Panipat,Panipat,Tomato,Other,FAQ,01/10/2025,1000,2500,1750
+"Himachal Pradesh",Kangra,Dharamshala,Brinjal,Other,FAQ,01/10/2025,2400,2800,2600
+"Himachal Pradesh",Kangra,Dharamshala,Carrot,Other,FAQ,01/10/2025,3000,3200,3100
+"Himachal Pradesh",Kangra,Dharamshala,"French Beans (Frasbean)",Other,FAQ,01/10/2025,8000,8500,8250
+"Himachal Pradesh",Kangra,Dharamshala,Papaya,Other,Medium,01/10/2025,4000,4500,4250
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Brinjal,Brinjal,FAQ,01/10/2025,2800,3500,3200
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Colacasia,Colacasia,FAQ,01/10/2025,3200,3600,3400
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Garlic,Average,FAQ,01/10/2025,10000,15000,12500
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Ginger(Green),"Green Ginger",FAQ,01/10/2025,7000,7500,7200
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Lemon,Lemon,FAQ,01/10/2025,6000,6500,6200
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Mashrooms,Mashrooms,FAQ,01/10/2025,18000,19000,18500
+"Himachal Pradesh",Kangra,Kangra(Jaisinghpur),Raddish,Raddish,FAQ,01/10/2025,2800,3500,3200
+"Himachal Pradesh",Kangra,Palampur,Cabbage,Cabbage,FAQ,01/10/2025,3500,4000,3700
+"Himachal Pradesh",Kangra,Palampur,Ginger(Green),Other,FAQ,01/10/2025,6500,7000,6700
+"Himachal Pradesh",Kangra,Palampur,"Green Chilli","Green Chilly",FAQ,01/10/2025,10000,12000,11000
+"Himachal Pradesh",Kangra,Palampur,Onion,Other,FAQ,01/10/2025,1800,2000,1900
+"Himachal Pradesh",Kangra,Palampur,Papaya,Other,Medium,01/10/2025,3800,4000,3900
+"Himachal Pradesh",Kangra,Palampur,Pomegranate,Other,Medium,01/10/2025,6000,16000,10000
+"Himachal Pradesh",Kangra,Palampur,Pumpkin,Other,FAQ,01/10/2025,2500,3000,2700
+"Himachal Pradesh",Kangra,Palampur,Tinda,Tinda,FAQ,01/10/2025,6000,7500,6700
+"Himachal Pradesh",Una,Santoshgarh,"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,2500,2500,2500
+"Himachal Pradesh",Una,Santoshgarh,"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,1500,2200,1850
+"Himachal Pradesh",Una,Santoshgarh,Capsicum,Capsicum,FAQ,01/10/2025,7500,7600,7550
+"Himachal Pradesh",Una,Santoshgarh,Lemon,Other,FAQ,01/10/2025,5500,5500,5500
+Karnataka,Bangalore,Ramanagara,Ashgourd,Ashgourd,Local,01/10/2025,2000,3200,2500
+Karnataka,Bangalore,Ramanagara,Beetroot,Beetroot,Local,01/10/2025,2800,3500,3300
+Karnataka,Bangalore,Ramanagara,"Bottle gourd","Bottle Gourd",Local,01/10/2025,600,1000,800
+Karnataka,Bangalore,Ramanagara,Carrot,Carrot,Local,01/10/2025,3200,4000,3500
+Karnataka,Bangalore,Ramanagara,Raddish,Raddish,Local,01/10/2025,1600,2400,2000
+Kerala,Alappuzha,Chengannur,"Banana - Green","Banana - Green",FAQ,01/10/2025,2900,3200,3000
+Kerala,Alappuzha,Chengannur,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,2800,3300,3000
+Kerala,Alappuzha,Chengannur,"Bottle gourd",Other,FAQ,01/10/2025,1900,2200,2000
+Kerala,Alappuzha,Chengannur,"Cluster beans","Cluster Beans",FAQ,01/10/2025,4800,5100,5000
+Kerala,Alappuzha,Chengannur,Colacasia,Colacasia,FAQ,01/10/2025,4900,5200,5000
+Kerala,Alappuzha,Chengannur,Cowpea(Veg),"Cowpea (Veg)",FAQ,01/10/2025,4800,5100,5000
+Kerala,Alappuzha,Chengannur,Drumstick,Other,FAQ,01/10/2025,3800,4300,4000
+Kerala,Alappuzha,Chengannur,Ginger(Green),"Green Ginger",FAQ,01/10/2025,0,0,7000
+Kerala,Alappuzha,Chengannur,"Green Chilli","Green Chilly",FAQ,01/10/2025,4800,5200,5000
+Kerala,Alappuzha,Chengannur,Onion,Onion,FAQ,01/10/2025,1900,2200,2000
+Kerala,Alappuzha,Cherthala,Ashgourd,Other,FAQ,01/10/2025,3200,3400,3300
+Kerala,Alappuzha,Cherthala,Cabbage,Cabbage,FAQ,01/10/2025,3200,3400,3300
+Kerala,Alappuzha,Harippad,Ashgourd,Other,FAQ,01/10/2025,3000,3600,3000
+Kerala,Alappuzha,Harippad,Beetroot,Other,FAQ,01/10/2025,5000,5500,5000
+Kerala,Alappuzha,Harippad,Brinjal,Other,FAQ,01/10/2025,4000,4500,4000
+Kerala,Alappuzha,Harippad,Colacasia,Other,FAQ,01/10/2025,8000,8600,8000
+Kerala,Kannur,Thalasserry,Cowpea(Veg),Other,FAQ,01/10/2025,3400,3800,3500
+Kerala,Kollam,Anchal,Ashgourd,Other,FAQ,01/10/2025,3800,4000,3900
+Kerala,Kollam,Anchal,Banana,"Nendra Bale",Medium,01/10/2025,6000,6200,6100
+Kerala,Kollam,Anchal,Banana,Palayamthodan,Medium,01/10/2025,3000,3200,3100
+Kerala,Kollam,Anchal,Banana,"Red Banana",Medium,01/10/2025,7000,7200,7100
+Kerala,Kollam,Anchal,Banana,Robusta,Medium,01/10/2025,4000,4200,4100
+Kerala,Kollam,Anchal,Beetroot,Other,FAQ,01/10/2025,3500,3700,3600
+Kerala,Kollam,Anchal,Capsicum,Capsicum,FAQ,01/10/2025,6300,6500,6400
+Kerala,Kollam,Anchal,"Elephant Yam (Suran)","Elephant Yam (Suran)",FAQ,01/10/2025,4500,4700,4600
+Kerala,Kollam,Anchal,Tapioca,Other,FAQ,01/10/2025,2700,2900,2800
+Kerala,Kottayam,Pampady,Amaranthus,Amaranthus,FAQ,01/10/2025,3000,4500,3500
+Kerala,Kottayam,Pampady,Banana,Robusta,Medium,01/10/2025,3500,4500,4000
+Kerala,Kottayam,Pampady,"Banana - Green","Banana - Green",FAQ,01/10/2025,6000,7500,6500
+Kerala,Kottayam,Pampady,Brinjal,Brinjal,FAQ,01/10/2025,3500,5000,4500
+Kerala,Kottayam,Pampady,"Little gourd (Kundru)",Other,FAQ,01/10/2025,3500,5000,4500
+Kerala,Kottayam,Pampady,Pumpkin,Pumpkin,FAQ,01/10/2025,2500,4500,3500
+Kerala,Kottayam,Pampady,Snakeguard,Other,FAQ,01/10/2025,2500,4000,3500
+Kerala,Kozhikode(Calicut),Mukkom,Beetroot,Beetroot,FAQ,01/10/2025,3000,3400,3200
+Kerala,Kozhikode(Calicut),Mukkom,"Bhindi(Ladies Finger)",Bhindi,FAQ,01/10/2025,3000,3300,3100
+Kerala,Kozhikode(Calicut),Mukkom,Carrot,Carrot,FAQ,01/10/2025,5300,5800,5500
+Kerala,Kozhikode(Calicut),Mukkom,Ginger(Green),"Green Ginger",FAQ,01/10/2025,7300,7800,7500
+Kerala,Kozhikode(Calicut),Mukkom,Orange,Other,Large,01/10/2025,8500,9500,9000
+Kerala,Kozhikode(Calicut),Mukkom,Potato,Other,FAQ,01/10/2025,2600,3000,2800
+Kerala,Pathanamthitta,"RANNI VFPCK",Amphophalus,Amphophalus,FAQ,01/10/2025,3500,4000,3600
+"Madhya Pradesh",Badwani,Sendhwa(F&V),"Bottle gourd","Bottle Gourd",FAQ,01/10/2025,700,1100,900
+"Madhya Pradesh",Badwani,Sendhwa(F&V),Brinjal,Round,FAQ,01/10/2025,700,1400,1100
+"Madhya Pradesh",Badwani,Sendhwa(F&V),Ginger(Green),"Green Ginger",FAQ,01/10/2025,1800,2600,2200
+"Madhya Pradesh",Badwani,Sendhwa(F&V),Spinach,Spinach,FAQ,01/10/2025,650,1000,900
+"Madhya Pradesh",Badwani,Sendhwa(F&V),"Sponge gourd","Sponge gourd",FAQ,01/10/2025,900,1400,1200
+"Madhya Pradesh",Dhar,Manawar,"Kabuli Chana(Chickpeas-White)","Dollar Gram",FAQ,01/10/2025,5600,9600,8000
+"Madhya Pradesh",Dhar,Manawar,Maize,Local,FAQ,01/10/2025,1500,1500,1500
+"Madhya Pradesh",Indore,Indore,Wheat,"Mill Quality",FAQ,01/10/2025,2476,2650,2650
+"Madhya Pradesh",Morena,Sabalgarh(F&V),Potato,Desi,FAQ,01/10/2025,700,1000,850
+"Madhya Pradesh",Morena,Sabalgarh(F&V),Tomato,Deshi,FAQ,01/10/2025,2000,2000,2000
+"Madhya Pradesh",Ratlam,"A lot",Wheat,Wheat,FAQ,01/10/2025,2500,2500,2500
+"Madhya Pradesh",Sagar,Shahagarh,Wheat,"Mill Quality",Non-FAQ,01/10/2025,2500,2500,2500
+"Madhya Pradesh",Seoni,Chhpara,Wheat,"Mill Quality",FAQ,01/10/2025,2400,2400,2400
+Maharashtra,Ahmednagar,Shrirampur,"Bhindi(Ladies Finger)",Other,Local,01/10/2025,2500,3000,2750
+Maharashtra,Ahmednagar,Shrirampur,Brinjal,Other,Local,01/10/2025,3000,4000,3500
+Maharashtra,Ahmednagar,Shrirampur,Coriander(Leaves),Other,Local,01/10/2025,10,15,12
+Maharashtra,Ahmednagar,Shrirampur,Cucumbar(Kheera),Other,Local,01/10/2025,1000,1500,1250
+Maharashtra,Ahmednagar,Shrirampur,Ginger(Green),Other,Local,01/10/2025,2000,3000,2500
+Maharashtra,Ahmednagar,Shrirampur,"Green Chilli",Other,Local,01/10/2025,2500,3000,2750
+Maharashtra,Ahmednagar,Shrirampur,Lime,Other,Local,01/10/2025,2000,3000,2500
+Maharashtra,Ahmednagar,Shrirampur,Papaya,Other,Local,01/10/2025,1000,1500,1250
+Maharashtra,Ahmednagar,Shrirampur,Ridgeguard(Tori),Other,Local,01/10/2025,4000,5000,4500
+Maharashtra,Jalgaon,Jalgaon(Masawat),Jowar(Sorghum),Other,Non-FAQ,01/10/2025,2200,2200,2200
+Maharashtra,Mumbai,Mumbai,Cauliflower,Other,Local,01/10/2025,600,1200,900
+Maharashtra,Mumbai,Mumbai,Ginger(Green),Other,Local,01/10/2025,3000,7000,5000
+Maharashtra,Mumbai,Mumbai,Guar,Other,Local,01/10/2025,6000,10000,8000
+Maharashtra,Mumbai,Mumbai,"Sweet Pumpkin",Other,Local,01/10/2025,1400,2800,2100
+Maharashtra,Nagpur,Kalmeshwar,"Bhindi(Ladies Finger)",Other,Local,01/10/2025,1535,2000,1855
+Maharashtra,Nagpur,Kalmeshwar,Brinjal,Other,Local,01/10/2025,1505,2000,1815
+Maharashtra,Nagpur,Kalmeshwar,Raddish,Other,Local,01/10/2025,1020,1500,1340
+Maharashtra,Pune,Pune(Pimpri),Beans,Other,Local,01/10/2025,3000,4000,3500
+Maharashtra,Pune,Pune(Pimpri),Beetroot,Other,Local,01/10/2025,1400,1800,1600
+Maharashtra,Pune,Pune(Pimpri),Tomato,Local,Local,01/10/2025,1000,2000,1500
+Maharashtra,Raigad,Alibagh,Rice,Other,Local,01/10/2025,2500,2700,2600
+Maharashtra,Satara,Vai,Ridgeguard(Tori),Other,Local,01/10/2025,2500,3500,3000
+Nagaland,Tsemenyu,Tsemenyu,"Leafy Vegetable","Leafy Vegetables",FAQ,01/10/2025,2000,2500,2200
+Odisha,Balasore,Jaleswar,Pumpkin,Other,FAQ,01/10/2025,1800,2300,2000
+Odisha,Boudh,Boudh,Cucumbar(Kheera),Other,FAQ,01/10/2025,3500,4500,4000
+Odisha,Boudh,Boudh,Potato,Other,Non-FAQ,01/10/2025,1000,1500,1200
+Punjab,Faridkot,Sadiq,Paddy(Dhan)(Basmati),1121,FAQ,01/10/2025,2555,2555,2555
+Punjab,Hoshiarpur,Mukerian,"Field Pea","Field Pea",FAQ,01/10/2025,6500,8500,7500
+Punjab,Hoshiarpur,Mukerian,Ginger(Dry),Vegitable-fresh,FAQ,01/10/2025,4200,5000,4600
+Punjab,Ludhiana,Doraha,Onion,Other,Non-FAQ,01/10/2025,1600,2000,1850
+Punjab,Ludhiana,Ludhiana,Apple,Other,Medium,01/10/2025,2500,8000,3000
+Punjab,Ludhiana,Ludhiana,Beetroot,Other,FAQ,01/10/2025,1000,1800,1300
+Punjab,Ludhiana,Ludhiana,Brinjal,Other,FAQ,01/10/2025,1000,1600,1300
+Punjab,Ludhiana,Ludhiana,Cabbage,Other,FAQ,01/10/2025,600,1600,900
+Punjab,Ludhiana,Ludhiana,Capsicum,Other,FAQ,01/10/2025,2200,4500,3000
+Punjab,Ludhiana,Ludhiana,Lemon,Other,FAQ,01/10/2025,1000,2800,2000
+Punjab,Ludhiana,Ludhiana,Raddish,Other,FAQ,01/10/2025,700,2100,1500
+Punjab,Ludhiana,Sahnewal,Tomato,Tomato,FAQ,01/10/2025,3000,3000,3000
+Punjab,Tarntaran,Patti,Banana,Other,Medium,01/10/2025,2200,2600,2400
+Punjab,Tarntaran,Patti,Carrot,Other,FAQ,01/10/2025,1200,1600,1400
+Punjab,Tarntaran,Patti,"Green Chilli",Other,FAQ,01/10/2025,1200,1600,1400
+Punjab,Tarntaran,Patti,Tomato,Other,FAQ,01/10/2025,2000,2400,2200
+Rajasthan,Beawar,Beawar,"Barley (Jau)",Other,FAQ,01/10/2025,2400,2550,2475
+Rajasthan,Dungarpur,Dungarpur,Cabbage,Cabbage,FAQ,01/10/2025,1800,2300,2000
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Apple,Apple,Medium,01/10/2025,2900,3300,3100
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Brinjal,Brinjal,FAQ,01/10/2025,1600,2000,1800
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Capsicum,Other,FAQ,01/10/2025,4900,5300,5100
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Onion,Other,FAQ,01/10/2025,1400,1800,1600
+Rajasthan,Ganganagar,"Sriganganagar (F&V)",Tinda,Other,FAQ,01/10/2025,3000,3400,3200
+Rajasthan,Ganganagar,Suratgarh,Cotton,American,FAQ,01/10/2025,6800,7325,7185
+Rajasthan,Ganganagar,Suratgarh,Tomato,Deshi,FAQ,01/10/2025,4300,4500,4400
+Rajasthan,Ganganagar,Suratgarh,Wheat,Other,FAQ,01/10/2025,2505,2625,2518
+Rajasthan,"Jaipur Rural",Bassi,Mustard,Other,Non-FAQ,01/10/2025,6065,6065,6065
+Rajasthan,"Jaipur Rural","Chomu (Grain)","Bajra(Pearl Millet/Cumbu)",Other,Non-FAQ,01/10/2025,2180,2180,2180
+Telangana,"Ranga Reddy",Chevella,Cabbage,Cabbage,FAQ,01/10/2025,2000,2000,2000
+Telangana,"Ranga Reddy",Chevella,Cauliflower,"African Sarson",FAQ,01/10/2025,2000,2000,2000
+Telangana,"Ranga Reddy",Chevella,"Green Chilli","Green Chilly",FAQ,01/10/2025,7000,7000,7000
+Tripura,"South District",Barpathari,Brinjal,Round/Long,FAQ,01/10/2025,6400,6600,6500
+"Uttar Pradesh",Bulandshahar,Gulavati,"Bhindi(Ladies Finger)",Other,FAQ,01/10/2025,2000,2200,2100
+"Uttar Pradesh",Bulandshahar,Gulavati,Cauliflower,Cauliflower,FAQ,01/10/2025,1000,1200,1100
+"Uttar Pradesh",Bulandshahar,Gulavati,Onion,Red,FAQ,01/10/2025,1400,1600,1500
+"Uttar Pradesh",Etah,Aliganj,"Bajra(Pearl Millet/Cumbu)",Deshi,FAQ,01/10/2025,2100,2125,2110
+"Uttar Pradesh",Hathras,Shadabad,Tomato,Deshi,FAQ,01/10/2025,2500,2600,2550
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Brinjal,Other,FAQ,01/10/2025,1950,1998,1974
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Cabbage,Cabbage,FAQ,01/10/2025,1720,1785,1750
+"Uttar Pradesh","Khiri (Lakhimpur)",Maigalganj,Pumpkin,Pumpkin,FAQ,01/10/2025,1700,1760,1730
+"Uttar Pradesh",Sitapur,Sitapur,Potato,Desi,FAQ,01/10/2025,1000,1200,1120
+"West Bengal",Darjeeling,Darjeeling,Cabbage,Other,FAQ,01/10/2025,2600,2800,2700
+"West Bengal",Darjeeling,Darjeeling,"Squash(Chappal Kadoo)",Other,FAQ,01/10/2025,1400,1600,1500
+"West Bengal",Darjeeling,Darjeeling,Tomato,Other,FAQ,01/10/2025,3900,4100,4000
+"West Bengal",Darjeeling,Siliguri,Ginger(Green),"Green Ginger",FAQ,01/10/2025,7300,7500,7400
+"West Bengal",Darjeeling,Siliguri,"Green Chilli","Green Chilly",FAQ,01/10/2025,5300,5500,5400
+"West Bengal",Darjeeling,Siliguri,"Squash(Chappal Kadoo)",Other,FAQ,01/10/2025,800,1000,900
+"West Bengal",Medinipur(E),Egra/contai,"Bitter gourd","Bitter Gourd",FAQ,01/10/2025,2500,2700,2600
+"West Bengal",Medinipur(W),Ghatal,Potato,Jyoti,FAQ,01/10/2025,1300,1500,1400
+"West Bengal","North 24 Parganas",Barasat,"Green Chilli",Other,FAQ,01/10/2025,6500,6500,6500
