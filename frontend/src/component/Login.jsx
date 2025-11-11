@@ -6,7 +6,7 @@ import {Link} from 'react-router-dom'
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import { useTranslation } from 'react-i18next';
-import { Mail, Lock, LogIn, Tractor, Leaf } from 'lucide-react'; // आइकनों को आयात करें
+import { Mail, Lock, LogIn, Tractor, Leaf } from 'lucide-react'; 
 
 const Login = () => {
     const { register, handleSubmit, formState: { errors } } = useForm();
@@ -34,7 +34,7 @@ const Login = () => {
     };
 
     return (
-        <div className="flex items-center justify-center min-h-screen bg-gray-50 p-4">
+        <div className="flex items-center justify-center min-h-screen bg-gray-500 p-4">
             <div className="grid grid-cols-1 lg:grid-cols-2 max-w-5xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden">
                 
                 

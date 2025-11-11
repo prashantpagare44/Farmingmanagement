@@ -8,13 +8,16 @@ import dashboard from './routes/dashboardroute.js'
 import marketRoutes from './routes/marketroutes.js' 
 import  passport from  'passport';
 import session from 'express-session'
+import chatbot from './routes/chatbotroutes.js'
+import Analytics from './routes/analytics.js'
 // import dataImporterJob from './dataImporter.js'; 
 
 
 import cors from 'cors';
 import './middlewares/Passport.js';
 const app = express();
-app.use(express.json());
+app.use(express.json({ limit: '50mb' }));
+app.use(express.urlencoded({ extended: true, limit: '50mb' }));
 dotenv.config();
 
 
@@ -40,7 +43,9 @@ app.use(passport.session());
 app.use('/api/auth/',routes);
 app.use('/api/dashboard/',dashboard)
 app.use('/api/market/', marketRoutes)
-
+app.use('/api/ai/',chatbot)
+app.use('/api/analytics/',Analytics)
+app.use('/api/',marketRoutes)
 
 
 

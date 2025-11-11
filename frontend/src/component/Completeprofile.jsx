@@ -51,13 +51,11 @@ const CompleteProfile = () => {
             navigate('/dashboard');
             
         } catch (error) {
-        // ✅ Fix: यहाँ त्रुटि को ठीक किया गया है
         console.error(
           "Detailed Backend Error:", 
           error.response?.data?.details || error.response?.data?.message || error.message
         );
         
-        // ✅ Alert को भी अधिक जानकारी दें
         alert(
           'प्रोफ़ाइल अपडेट करने में विफल। ' + 
           (error.response?.data?.message || '')
@@ -101,7 +99,7 @@ const CompleteProfile = () => {
         <div className="flex items-center justify-center min-h-screen bg-gray-50 p-6">
             <div className="bg-white p-8 rounded-xl shadow-2xl w-full max-w-4xl">
                 <h2 className="text-3xl font-bold text-center mb-6 text-gray-800">
-                    अपनी प्रोफ़ाइल पूरी करें ✨
+                    Profile update and complete✨
                 </h2>
                 
                 <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
@@ -151,7 +149,7 @@ const CompleteProfile = () => {
                             </div>
                         </div>
 
-                        {/* Right Column */}
+                       
                         <div>
                             <h3 className="text-xl font-semibold border-b-2 border-green-500 pb-2 mb-4 text-gray-700">स्थान-संबंधी जानकारी</h3>
                             <div className="space-y-4">
@@ -187,7 +185,7 @@ const CompleteProfile = () => {
                         type="submit" 
                         className="w-full bg-green-600 text-white font-bold py-3 rounded-md shadow-lg hover:bg-green-700 transition-colors duration-200 flex items-center justify-center space-x-2 mt-8"
                     >
-                        <span>प्रोफ़ाइल पूरी करें</span>
+                        <span>profile complete or edit </span>
                         <Check size={20} />
                     </button>
                 </form>

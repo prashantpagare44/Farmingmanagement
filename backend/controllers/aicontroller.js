@@ -1,57 +1,55 @@
-import dotenv from 'dotenv';
-dotenv.config();
 
 import { GoogleGenAI } from '@google/genai'
-import User from '../models/User.js'
+import dotenv from 'dotenv';
+dotenv.config(); 
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+const model = "gemini-2.5-flash";
 
-const model = "gemini-2.5-flash"
-
-export const genCropRecommendation = async(req, res)=>{
-
-    const userId = req.user._id;
-
-    try{
-    const user = await User.findById(userId); 
-        if(!user || ! user.soilType || !user.state)
-        {
-            return res.status(400).json({message:'प्रोफ़ाइल में मिट्टी या राज्य की जानकारी अधूरी है।'})
-        }
-        const userSoil = user.soilType.toUpperCase(); // ✅ UPPERCASE का उपयोग करें
-        const userState = user.state.toUpperCase();
-
-          const prompt = `
-            आप भारत के एक कृषि विशेषज्ञ हैं।
-            आपके सामने एक किसान है जिसका राज्य '${userState}' है और मिट्टी का प्रकार '${userSoil}' है।
-            इन कारकों को ध्यान में रखते हुए, अत्यधिक उपज (highest yield) और बाज़ार मूल्य के लिए, 
-            आप उसे कौन सी 3 फ़सलें सुझाएँगे? 
-            उत्तर को एक सादी, हिंदी सूची (केवल फसलों के नाम, उदाहरण: गेहूँ, चना, सोयाबीन) के रूप में दें।
-        `;
-
-        const response = await ai.models.generateContent({
-            model:model,
-            contents:prompt,
-            config:{
-                temperature:0.2
-            }
-        })
-        const rawText = response.text.trim();
-
-        const recommendedCrops = rawText.split('/n')
-        .map(line=>line.replace(/^\d+\.\s*/,'').trim())
-        .filter(line=>line.length>0);
-
-        res.status(200).json({
-            message:`आपके लिए Gemini AI की सलाह: ${recommendedCrops.join(', ')}`,
-            recommendation:recommendedCrops
-        });
-         
-    }
-    catch(error)
-    {
-       console.log('Gemini Api error',error)
-       res.status(500).json({message:"Ai connection failed"})
-    }
+function base64ToGenerativePart(base64Data, mimeType) {
+    return {
+        inlineData: {
+            data: base64Data, 
+            mimeType,        
+        },
+    };
 }
 
+export const diagnoseCrop = async (req, res) => {
+    const { base64Image, mimeType, cropName } = req.body;
+    
+    if (!base64Image || !mimeType) {
+        return res.status(400).json({ message: 'कृपया तस्वीर और MIME प्रकार प्रदान करें।' });
+    }
+
+    try {
+        // const ai = new GoogleGenAI(process.env.GEMINI_API_KEY);
+        const imagePart = base64ToGenerativePart(base64Image, mimeType);
+        
+        const systemInstruction = `आप एक विशेषज्ञ कृषि रोग विशेषज्ञ (Agri-Pathologist) हैं। आपका कार्य: 1. दी गई फसल की तस्वीर का विश्लेषण करें। 2. बीमारी का नाम (हिंदी और अंग्रेजी में) पहचानें। 3. बीमारी के कारण बताएं। 4. इसके निवारण (रोकथाम और उपचार) के लिए सरल, प्रभावी रासायनिक और जैविक उपाय हिंदी में बिंदुवार (bullet points) दें।`;
+        
+        const prompt = `इस ${cropName} की फसल की तस्वीर का विश्लेषण करें और विस्तृत निदान (Diagnosis) और उपचार (Treatment) प्रदान करें।`;
+
+        const response = await ai.models.generateContent({
+            model: "gemini-2.5-flash", 
+            contents: [{ 
+                role: "user", 
+                parts: [
+                    imagePart, 
+                    { text: prompt } 
+                ] 
+            }],
+            config: {
+                systemInstruction: systemInstruction,
+            },
+        });
+        
+        const geminiResponseText = response.text;
+        
+        res.json({ diagnosis: geminiResponseText });
+
+    } catch (error) {
+        console.error("Gemini Multi-modal API Error:", error);
+        res.status(500).json({ message: 'तस्वीर का विश्लेषण करने में आंतरिक सर्वर त्रुटि।', error: error.message });
+    }
+};
